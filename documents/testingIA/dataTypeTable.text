@@ -1,0 +1,5 @@
+1,string_table
+2,number_table
+3,date_table
+4,boolean_table
+5,clob_table

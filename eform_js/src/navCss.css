@@ -1,0 +1,683 @@
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+        "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+        sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+    font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+        monospace;
+}
+
+.title {
+    color: white;
+}
+
+.react-bootstrap-table table {
+    table-layout: auto !important;
+}
+
+
+
+* {
+    font-family: Arial;
+}
+
+.btn-primary {
+    background-color: #337ab7 !important;
+}
+
+.header-class {
+    background-color: #337AB7;
+    color: white;
+
+}
+
+/* Pagination css */
+
+.pagination>.active>a,
+.pagination>.active>span,
+.pagination>.active>a:hover,
+.pagination>.active>span:hover,
+.pagination>.active>a:focus,
+.pagination>.active>span:focus {
+    z-index: 3;
+    color: #fff;
+    background-color: #2c689c;
+    border-color: #2c689c;
+    cursor: pointer;
+}
+
+.edit-icon {
+    /* z-index: 99 !important; */
+    z-index: 1;
+    position: absolute;
+    right: 3%;
+    top: 0.7em;
+    cursor: pointer;
+}
+
+
+.red-background {
+    background-color: #CC0000;
+}
+
+
+.navbar {
+    height: 70px;
+}
+
+/* .navbar-brand {
+  font-size: 2em;
+} */
+
+
+.nav-item:hover {
+    background-color: #B70F0A;
+    height: 5em;
+}
+
+
+.nav-link {
+    font-weight: 500;
+    font-size: 1.5em;
+}
+
+.nav-item {
+    height: 100%;
+    padding: 1em;
+    /* background-color: pink; */
+}
+
+.nav-text {
+    font-size: 2em;
+    font-weight: 700;
+    color: white;
+}
+
+.container-padding {
+    padding: 3em;
+}
+
+.border {
+    border-style: solid;
+}
+
+.details-select {
+    border: none;
+    color: #337AB7;
+    background-color: transparent;
+}
+
+.div-center {
+    display: flex;
+    align-items: center;
+}
+
+.info-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.slick-prev:before,
+.slick-next:before {
+    color: grey !important;
+}
+
+.photo-size {
+    height: 200px;
+    width: 200px;
+}
+
+.sticky-header {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+}
+
+/*new css*/
+#dropdown-item-button {
+    color: black;
+}
+
+.states .dropdown-toggle,
+.states .show {
+    border: 1px solid #ced4da !important;
+    background: white !important;
+    color: black;
+    width: 100%;
+}
+
+.states .dropdown-toggle:hover,
+.states .dropdown-toggle:focus,
+.states .dropdown-toggle:active {
+    color: black;
+    border: 1px solid #80bdff !important;
+}
+
+.debug {
+    border: 1px solid red !important;
+}
+
+.footer-btns {
+    width: 100%;
+}
+
+.footer-btns .form-group.col {
+    padding: 0;
+    margin-bottom: 0;
+}
+
+.flex-end {
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.clear-btn {
+    width: 120px !important;
+    border: 1px solid #757575 !important;
+    background: white !important;
+    color: #333 !important;
+}
+
+.no-margin {
+    margin: 0 !important;
+}
+
+.required {
+    color: #dc3545;
+}
+
+.collision-image {
+    width: 95%;
+    height: 240px;
+    border: 1px solid black;
+}
+
+.vehicle-container {
+    height: 180px;
+    width: 340px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.lookup {
+    background-color: #007bff !important;
+    color: white !important;
+    border: none !important;
+    border-top-right-radius: 4px !important;
+    border-bottom-right-radius: 4px !important;
+}
+
+.owner-is-passenger {
+    color: #007bff !important;
+}
+
+.collision-title {
+    width: 93%;
+    padding-top: 12px;
+    position: absolute;
+    font-size: 20px;
+    text-align: center;
+    z-index: 99999;
+}
+
+.collision-update-hide {
+    display: none !important;
+}
+
+.collision-update {
+    position: absolute;
+    z-index: 99999;
+    width: 92.33%;
+    height: 85px;
+    bottom: 0px;
+    display: flex;
+    justify-content: center;
+    padding-top: 22px;
+    font-size: 22px;
+    background: gray;
+    color: white;
+}
+
+.collision-container:hover {
+    cursor: pointer;
+}
+
+textarea:focus,
+textarea.form-control:focus,
+input.form-control:focus,
+input[type='text']:focus,
+input[type='password']:focus,
+input[type='email']:focus,
+input[type='number']:focus,
+[type='text'].form-control:focus,
+[type='password'].form-control:focus,
+[type='email'].form-control:focus,
+[type='tel'].form-control:focus,
+[contenteditable].form-control:focus {
+    box-shadow: inset 0 -1px 0 transparent;
+}
+
+.btn:focus,
+.btn:active {
+    outline: none !important;
+    box-shadow: inset 0 -1px 0 transparent !important;
+}
+
+select:focus {
+    outline: none !important;
+    box-shadow: inset 0 -1px 0 transparent !important;
+}
+
+.round-btn {
+    width: 35px;
+    height: 35px;
+    border-radius: 100%;
+    padding: 5px;
+    margin-left: 13px;
+    margin-right: 13px;
+    text-align: center;
+    background-color: #007bff;
+    color: white;
+}
+
+.btns-container {
+    margin: 3px;
+    display: flex;
+    flex-direction: row;
+}
+
+.vehicle-btns-container {
+    margin: 3px;
+    display: flex;
+    margin-top: 25px;
+    left: 100px;
+    flex-direction: row;
+    position: absolute;
+}
+
+.tiller-vehicle-btns-container {
+    margin: 3px;
+    display: flex;
+    margin-top: 38px;
+    left: 30px;
+    flex-direction: row;
+    position: absolute;
+}
+
+.tiller-vehicle-btns-container .round-btn-holder {
+    width: 24px;
+    height: 24px;
+}
+
+.tiller-vehicle-btns-container .round-btn {
+    width: 24px;
+    height: 24px;
+    border-radius: 100%;
+    font-size: 12px;
+    margin-left: 0px !important;
+    margin-right: 0px !important;
+    background-color: #007bff;
+    color: white;
+}
+
+.tiller-vehicle-btns-container .btns-container {
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
+.tiller-vehicle-btns-container .empty {
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
+.tiller-vehicle-btns-container .empty {
+    height: 24px;
+    cursor: default !important;
+}
+
+.tiller-vehicle-btns-container .btns-col {
+    margin-right: 6px;
+}
+
+.amb-vehicle-btns-container {
+    margin: 3px;
+    display: flex;
+    margin-top: 38px;
+    left: 102px;
+    flex-direction: row;
+    position: absolute;
+}
+
+.amb-vehicle-btns-container .round-btn-holder {
+    width: 24px;
+    height: 24px;
+}
+
+.amb-vehicle-btns-container .round-btn {
+    width: 24px;
+    height: 24px;
+    border-radius: 100%;
+    font-size: 12px;
+    margin-left: 0px !important;
+    margin-right: 0px !important;
+    background-color: #007bff;
+    color: white;
+}
+
+.amb-vehicle-btns-container .btns-container {
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.amb-vehicle-btns-container .empty {
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.amb-vehicle-btns-container .empty {
+    height: 24px;
+    cursor: default !important;
+}
+
+.amb-vehicle-btns-container .btns-col {
+    margin-right: 6px;
+}
+
+.btns-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.btns-col .btns-container {
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
+.middle-container {
+    width: 320px;
+    display: flex;
+    justify-content: space-evenly !important;
+    flex-direction: row;
+}
+
+.middle-container .vertical-bar {
+    background: transparent !important;
+}
+
+.bars-container {
+    display: flex;
+    flex-direction: row;
+}
+
+.bar {
+    height: 20px;
+    background-color: black;
+    width: 3px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.vertical-bar {
+    width: 20px;
+    height: 3px;
+    margin-left: 8px;
+    margin-right: 8px;
+}
+
+.no-margin-right {
+    margin-right: 0 !important;
+}
+
+.no-margin-left {
+    margin-left: 0 !important;
+}
+
+.vehicle-container {
+    width: 100%;
+    height: 260px;
+    display: flex;
+    flex-direction: column;
+}
+
+.vehicle-image-container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    align-items: center;
+}
+
+.spaceholder {
+    height: 20px;
+}
+
+.rotate-bar1 {
+    transform: translateY(10px) translateX(45px) rotate(130deg);
+}
+
+.rotate-bar2 {
+    transform: translateY(10px) translateX(-40px) rotate(45deg);
+}
+
+.rotate-bar3 {
+    transform: translateY(-10px) translateX(45px) rotate(45deg);
+}
+
+.rotate-bar4 {
+    transform: translateY(-10px) translateX(-40px) rotate(130deg);
+}
+
+.fix-datepicker .react-datepicker__input-container {
+    border: 1px solid transparent !important;
+}
+
+.fix-datepicker .react-datepicker-wrapper {
+    width: 100%;
+}
+
+.fix-datepicker .react-datepicker__input-container input {
+    padding-left: 6px;
+    border: 1px solid #ced4da !important;
+    height: 37px;
+    width: 100%;
+    border-radius: 4px;
+}
+
+.fix-datepicker .react-datepicker__input-container input:focus {
+    outline: none !important;
+    box-shadow: inset 0 -1px 0 transparent !important;
+    border: 1px solid #80bdff !important;
+}
+
+.lookup:hover {
+    cursor: pointer;
+}
+
+.selectdiv:after {
+    content: url("data:image/svg+xml;utf8,<svg fill='black' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/><path d='M0 0h24v24H0z' fill='none'/></svg>");
+    color: #ced4da;
+    right: 6px;
+    height: 36px;
+    background-color: white;
+    margin-top: 1px;
+    padding: 6px 0px 0px 0px;
+    border-left: 1px solid #ced4da;
+    border-bottom-right-radius: 4px;
+    border-top-right-radius: 4px;
+    position: absolute;
+    pointer-events: none;
+}
+
+/* IE11 hide native button (thanks Matt!) */
+select::-ms-expand {
+    display: none;
+}
+
+.selectdiv select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    /* Add some styling */
+
+    display: block;
+    width: 100%;
+    float: right;
+    font-size: 16px;
+    line-height: 1.75;
+    color: #333;
+    background-color: #ffffff;
+    background-image: none;
+    border: 1px solid #ced4da;
+    -ms-word-break: normal;
+    word-break: normal;
+}
+
+.selectdiv select:hover {
+    cursor: pointer;
+}
+
+.close:focus,
+.close:active {
+    outline: none !important;
+    box-shadow: inset 0 -1px 0 transparent !important;
+}
+
+.custom-radio {
+    margin-right: 20px !important;
+    width: 70px !important;
+}
+
+.question_label {
+    padding-left: 8px !important;
+    width: 220px !important;
+}
+
+.round-btn-holder {
+    width: 35px;
+    height: 35px;
+    border-radius: 100%;
+    margin-left: 13px;
+    margin-right: 13px;
+    text-align: center;
+    color: red;
+    font-weight: bold;
+    font-size: 23px;
+}
+
+
+.round-btn-holder:hover,
+.round-btn:hover {
+    cursor: pointer;
+}
+
+
+/* remove z-index of sticky header */
+/* .sticky-header {
+  z-index: 0;
+} */
+
+.hide-index {
+    z-index: 0 !important;
+}
+
+.red {
+    background-color: red !important;
+}
+
+.empty {
+    cursor: default !important;
+}
+
+.owner-question {
+    padding-top: 6px;
+}
+
+.answer_row {
+    display: inline-block !important;
+}
+
+.answer_question {
+    width: 100%;
+}
+
+.towed_question_row {
+    margin-left: 12px !important;
+    margin-top: 6px !important;
+}
+
+/* alert message css */
+.react-confirm-alert-overlay {
+    z-index: 20000 !important
+}
+
+.react-confirm-alert-overlay .react-confirm-alert-body {
+    font-size: large;
+    text-align: center;
+}
+
+.react-confirm-alert-overlay .react-confirm-alert-body h1 {
+    font-size: larger;
+}
+
+.react-confirm-alert-overlay .react-confirm-alert-body .react-confirm-alert-button-group {
+    display: flex;
+    justify-content: end;
+}
+
+[class*="col-"] {
+    width: 100%;
+  }
+
+  @media only screen and (min-width: 600px) {
+    /* For tablets: */
+    .col-s-1 {width: 8.33%;}
+    .col-s-2 {width: 16.66%;}
+    .col-s-3 {width: 25%;}
+    .col-s-4 {width: 33.33%;}
+    .col-s-5 {width: 41.66%;}
+    .col-s-6 {width: 50%;}
+    .col-s-7 {width: 58.33%;}
+    .col-s-8 {width: 66.66%;}
+    .col-s-9 {width: 75%;}
+    .col-s-10 {width: 83.33%;}
+    .col-s-11 {width: 91.66%;}
+    .col-s-12 {width: 100%;}
+    h2, .h2 {
+        font-size: 1em;
+      }
+      h1, .h1 {
+        font-size: 1.3em;
+      }
+      p, .p {
+        font-size: .8em;
+      }
+  }
+  @media only screen and (min-width: 768px) {
+    /* For desktop: */
+    .col-1 {width: 8.33%;}
+    .col-2 {width: 16.66%;}
+    .col-3 {width: 25%;}
+    .col-4 {width: 33.33%;}
+    .col-5 {width: 41.66%;}
+    .col-6 {width: 50%;}
+    .col-7 {width: 58.33%;}
+    .col-8 {width: 66.66%;}
+    .col-9 {width: 75%;}
+    .col-10 {width: 83.33%;}
+    .col-11 {width: 91.66%;}
+    .col-12 {width: 100%;}
+  }
+
+  h1, .h1 { font-size: 2rem; font-weight: 900!important; }
+h2, .h2 { font-size: 1.75rem; font-weight: 700!important; }
+h3, .h3 { font-size: 1.5rem; }
+h4, .h4 { font-size: 1.25rem; }
+h5, .h5 { font-size: 1rem; }
+h6, .h6 { font-size: .75rem; }
+

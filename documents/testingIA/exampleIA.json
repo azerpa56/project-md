@@ -1,0 +1,131 @@
+{
+    "tittle":"alert", // aqui le asignamos el nombre a la aplicacion
+    "domain":"alert.com", //este es el dominio o url que tiene la aplicacion
+    "status": true, //su estado, el cual diferenciamos indicando que si es true esta activo y si es false no lo esta
+    // el values lo usamos para definir todos los elementos HTML, con los que vamos a trabajar, en este caso son 8 elementos
+    "values":[ 
+      {
+        "tables":{ //tables es usado para indicar a que hacemos referencia, siempre que hablemos de un elemento html debe de ser tablesId 3
+          "tablesId":3
+        },
+        "entityId":8, //en entityId, este va de la mano con la tabla_element, de acuerdo al elemento que querramos hacer referencia, por ejemplo, el entityId: 8 es un h1
+        "objectId":1, //este se utiliza para identificar de cual elemento estamos hablando, un elemento puede tener distintos arrays en values
+        "attribute":{ //Los atributos son aquellos que pertenecen a los elementos html, indican si es un id o className u otra cosa, adicional lo usamos para definir si algun elemento usa una funcion javascript
+          "attributeId":18
+        },
+        "dataTypeTableId": { //aqui definimos el tipo de dato que va a recibir el atributo, en este caso es un string
+            "dataTypeId": 1, //este es el id del tipo de dato, en este caso string
+            "type": "string_table" //este es el nombre del tipo de dato, en este caso string
+        },
+        "value": 1 //aqui definimos el valor que va a recibir el atributo, en este caso es un id, por lo que le asignamos el valor 1
+      },
+          {
+      "tables":{
+        "tablesId":3
+      },
+      "entityId":8,
+      "objectId":1,
+      "attribute":{
+        "attributeId":51
+      },
+      "dataTypeTableId": {
+          "dataTypeId": 1,
+          "type": "string_table"
+      },
+      "value": "hello world"
+      },
+          {
+      "tables":{
+        "tablesId":3
+      },
+      "entityId":8,
+      "objectId":3,
+      "attribute":{
+        "attributeId":45
+      },
+      "dataTypeTableId": {
+          "dataTypeId": 1,
+          "type": "string_table"
+      },
+      "value": "background=#563ae3, transform=translateX(500px) translateY(5px)" //aqui le estamos indicando el estilo que tendra el elemento con id 3, indicamos el color en hexadecimal y su ubicación
+      },
+      {
+      "tables":{
+        "tablesId":3
+      },
+      "entityId":1,
+      "objectId":2,
+      "attribute":{
+        "attributeId":18
+      },
+      "dataTypeTableId": {
+          "dataTypeId": 1,
+          "type": "string_table"
+      },
+      "value": 2
+      },
+              {
+      "tables":{
+        "tablesId":3
+      },
+      "entityId":3,
+      "objectId":3,
+      "attribute":{
+        "attributeId":18
+      },
+      "dataTypeTableId": {
+          "dataTypeId": 1,
+          "type": "string_table"
+      },
+      "value": 3
+      },
+              {
+      "tables":{
+        "tablesId":3
+      },
+      "entityId":3,
+      "objectId":3,
+      "attribute":{
+        "attributeId":30 //en este ejemplo el attributeId es 30 porque le estamos indicando que este elemento tiene un parent, el cual indicamos que el id de este elemento padre es el 2
+      },
+      "dataTypeTableId": {
+          "dataTypeId": 2,
+          "type": "number_table" //cada que hablemos del id de un elemento padre se debe de guardar en el numberTable
+      },
+      "value": 2 //y por ultimo el id del elemento padre
+      },
+              {
+      "tables":{
+        "tablesId":3
+      },
+      "entityId":3,
+      "objectId":3,
+      "attribute":{
+        "attributeId":51
+      },
+      "dataTypeTableId": {
+          "dataTypeId": 1,
+          "type": "string_table"
+      },
+      "value": "click"
+      },
+              {
+      "tables":{
+        "tablesId":3
+      },
+      "entityId":3,
+      "objectId":3,
+      "attribute":{
+        "attributeId":52
+      },
+      "dataTypeTableId": {
+          "dataTypeId": 5, 
+          "type": "clob_table" //en esta parte si es una funcion para un elemento, entonces le indicamos que es en la clob_table donde se va a guardar, ya que ahí se almacenarán los datos grandes
+      },
+      "value": "alert('¡Botón presionado!');"
+      }
+    ],
+    "customer":{ //en customer indicamos a cual cliente pertenece esta aplicacion
+      "customerId":1 //en este caso pertenece al cliente con id 1
+    }
+  }

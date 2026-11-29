@@ -1,0 +1,436 @@
+{
+    "eform": [
+        {
+            "html": [
+                {
+                    "emr_application_body_id": "B-37",
+                    "fk_emr_application_id": 31,
+                    "order_id": 1,
+                    "fk_emr_form_element_tag_id": null,
+                    "element_tag": "nav",
+                    "sections": [
+                        {
+                            "emr_application_body_id": 37,
+                            "fk_emr_application_id": 31,
+                            "body_order": 0,
+                            "body_element_tag": "div",
+                            "element_id": 0,
+                            "child_array": "255",
+                            "parent_id": 0,
+                            "attributes": [],
+                            "field_validation": [],
+                            "field_id": ""
+                        },
+                        {
+                            "emr_application_body_id": 37,
+                            "fk_emr_application_id": 31,
+                            "body_order": 1,
+                            "body_element_tag": "div",
+                            "element_id": 255,
+                            "child_array": "256",
+                            "parent_id": 0,
+                            "attributes": [
+                                {
+                                    "emr_application_id": 255,
+                                    "element_id": "S-255",
+                                    "attribute_desc": "className",
+                                    "attribute_value": "red-background"
+                                }
+                            ],
+                            "field_validation": [],
+                            "field_id": "S-255"
+                        },
+                        {
+                            "emr_application_body_id": 37,
+                            "fk_emr_application_id": 31,
+                            "body_order": 1,
+                            "body_element_tag": "nav",
+                            "element_id": 256,
+                            "child_array": "257",
+                            "parent_id": 255,
+                            "attributes": [
+                                {
+                                    "emr_application_id": 256,
+                                    "element_id": "S-256",
+                                    "attribute_desc": "className",
+                                    "attribute_value": "navbar navbar-light red-background"
+                                }
+                            ],
+                            "field_validation": [],
+                            "field_id": "S-256"
+                        },
+                        {
+                            "emr_application_body_id": 37,
+                            "fk_emr_application_id": 31,
+                            "body_order": 1,
+                            "body_element_tag": "div",
+                            "element_id": 257,
+                            "child_array": "258",
+                            "parent_id": 256,
+                            "attributes": [
+                                {
+                                    "emr_application_id": 257,
+                                    "element_id": "S-257",
+                                    "attribute_desc": "className",
+                                    "attribute_value": "container-fluid justify-content-between"
+                                }
+                            ],
+                            "field_validation": [],
+                            "field_id": "S-257"
+                        },
+                        {
+                            "emr_application_body_id": 37,
+                            "fk_emr_application_id": 31,
+                            "body_order": 1,
+                            "body_element_tag": "a",
+                            "element_id": 258,
+                            "child_array": "259,260",
+                            "parent_id": 257,
+                            "attributes": [
+                                {
+                                    "emr_application_id": 258,
+                                    "element_id": "S-258",
+                                    "attribute_desc": "className",
+                                    "attribute_value": "navbar-brand ml-4\" href=\"#"
+                                }
+                            ],
+                            "field_validation": [],
+                            "field_id": "S-258"
+                        },
+                        {
+                            "emr_application_body_id": 37,
+                            "fk_emr_application_id": 31,
+                            "body_order": 1,
+                            "body_element_tag": "img",
+                            "element_id": 259,
+                            "child_array": "",
+                            "parent_id": 258,
+                            "attributes": [
+                                {
+                                    "emr_application_id": 259,
+                                    "element_id": "S-259",
+                                    "attribute_desc": "src",
+                                    "attribute_value": "./logo.png"
+                                },
+                                {
+                                    "emr_application_id": 259,
+                                    "element_id": "S-259",
+                                    "attribute_desc": "width",
+                                    "attribute_value": "50"
+                                },
+                                {
+                                    "emr_application_id": 259,
+                                    "element_id": "S-259",
+                                    "attribute_desc": "height",
+                                    "attribute_value": "50"
+                                },
+                                {
+                                    "emr_application_id": 259,
+                                    "element_id": "S-259",
+                                    "attribute_desc": "className",
+                                    "attribute_value": "d-inline-block align-text-bottom"
+                                }
+                            ],
+                            "field_validation": [],
+                            "field_id": "S-259"
+                        },
+                        {
+                            "emr_application_body_id": 37,
+                            "fk_emr_application_id": 31,
+                            "body_order": 2,
+                            "body_element_tag": "span",
+                            "element_id": 260,
+                            "child_array": "",
+                            "parent_id": 258,
+                            "attributes": [
+                                {
+                                    "emr_application_id": 260,
+                                    "element_id": "S-260",
+                                    "attribute_desc": "className",
+                                    "attribute_value": "nav-text align-text-middle pl-2"
+                                },
+                                {
+                                    "emr_application_id": 260,
+                                    "element_id": "S-260",
+                                    "attribute_desc": "innerText",
+                                    "attribute_value": "BHS PFT File Load"
+                                }
+                            ],
+                            "field_validation": [],
+                            "field_id": "S-260"
+                        }
+                    ]
+                },
+                {
+                    "emr_application_body_id": "B-38",
+                    "fk_emr_application_id": 31,
+                    "order_id": 2,
+                    "fk_emr_form_element_tag_id": null,
+                    "element_tag": "body",
+                    "sections": [
+                        {
+                            "emr_application_body_id": 38,
+                            "fk_emr_application_id": 31,
+                            "body_order": 0,
+                            "body_element_tag": "div",
+                            "element_id": 0,
+                            "child_array": "261",
+                            "parent_id": 0,
+                            "attributes": [],
+                            "field_validation": [],
+                            "field_id": ""
+                        },
+                        {
+                            "emr_application_body_id": 38,
+                            "fk_emr_application_id": 31,
+                            "body_order": 1,
+                            "body_element_tag": "div",
+                            "element_id": 261,
+                            "child_array": "262,265",
+                            "parent_id": 0,
+                            "attributes": [
+                                {
+                                    "emr_application_id": 261,
+                                    "element_id": "S-261",
+                                    "attribute_desc": "className",
+                                    "attribute_value": "row mt-4"
+                                }
+                            ],
+                            "field_validation": [],
+                            "field_id": "S-261"
+                        },
+                        {
+                            "emr_application_body_id": 38,
+                            "fk_emr_application_id": 31,
+                            "body_order": 1,
+                            "body_element_tag": "div",
+                            "element_id": 262,
+                            "child_array": "263,264",
+                            "parent_id": 261,
+                            "attributes": [
+                                {
+                                    "emr_application_id": 262,
+                                    "element_id": "S-262",
+                                    "attribute_desc": "className",
+                                    "attribute_value": "row mt-4"
+                                }
+                            ],
+                            "field_validation": [],
+                            "field_id": "S-262"
+                        },
+                        {
+                            "emr_application_body_id": 38,
+                            "fk_emr_application_id": 31,
+                            "body_order": 1,
+                            "body_element_tag": "label",
+                            "element_id": 263,
+                            "child_array": "",
+                            "parent_id": 262,
+                            "attributes": [
+                                {
+                                    "emr_application_id": 263,
+                                    "element_id": "F-263",
+                                    "attribute_desc": "className",
+                                    "attribute_value": "form-check-label"
+                                },
+                                {
+                                    "emr_application_id": 263,
+                                    "element_id": "F-263",
+                                    "attribute_desc": "for",
+                                    "attribute_value": "S-262"
+                                },
+                                {
+                                    "emr_application_id": 263,
+                                    "element_id": "F-263",
+                                    "attribute_desc": "innerText",
+                                    "attribute_value": "Please Select File"
+                                }
+                            ],
+                            "field_validation": [],
+                            "field_id": "F-263"
+                        },
+                        {
+                            "emr_application_body_id": 38,
+                            "fk_emr_application_id": 31,
+                            "body_order": 2,
+                            "body_element_tag": "input",
+                            "element_id": 264,
+                            "child_array": "",
+                            "parent_id": 262,
+                            "attributes": [
+                                {
+                                    "emr_application_id": 264,
+                                    "element_id": "F-264",
+                                    "attribute_desc": "type",
+                                    "attribute_value": "file"
+                                },
+                                {
+                                    "emr_application_id": 264,
+                                    "element_id": "F-264",
+                                    "attribute_desc": "className",
+                                    "attribute_value": "form-control"
+                                },
+                                {
+                                    "emr_application_id": 264,
+                                    "element_id": "F-264",
+                                    "attribute_desc": "name",
+                                    "attribute_value": "S-262"
+                                },
+                                {
+                                    "emr_application_id": 264,
+                                    "element_id": "F-264",
+                                    "attribute_desc": "id",
+                                    "attribute_value": "Input File"
+                                }
+                            ],
+                            "field_validation": [],
+                            "field_id": "F-264"
+                        },
+                        {
+                            "emr_application_body_id": 38,
+                            "fk_emr_application_id": 31,
+                            "body_order": 0,
+                            "body_element_tag": "div",
+                            "element_id": 265,
+                            "child_array": "266",
+                            "parent_id": 261,
+                            "attributes": [
+                                {
+                                    "emr_application_id": 265,
+                                    "element_id": "S-265",
+                                    "attribute_desc": "className",
+                                    "attribute_value": "row mt-4"
+                                }
+                            ],
+                            "field_validation": [],
+                            "field_id": "S-265"
+                        },
+                        {
+                            "emr_application_body_id": 38,
+                            "fk_emr_application_id": 31,
+                            "body_order": 0,
+                            "body_element_tag": "button",
+                            "element_id": 266,
+                            "child_array": "",
+                            "parent_id": 265,
+                            "attributes": [
+                                {
+                                    "emr_application_id": 266,
+                                    "element_id": "S-266",
+                                    "attribute_desc": "type",
+                                    "attribute_value": "submit"
+                                },
+                                {
+                                    "emr_application_id": 266,
+                                    "element_id": "S-266",
+                                    "attribute_desc": "submit_url",
+                                    "attribute_value": ""
+                                },
+                                {
+                                    "emr_application_id": 266,
+                                    "element_id": "S-266",
+                                    "attribute_desc": "className",
+                                    "attribute_value": "btn btn-primary btn-sm"
+                                },
+                                {
+                                    "emr_application_id": 266,
+                                    "element_id": "S-266",
+                                    "attribute_desc": "innerText",
+                                    "attribute_value": "Upload"
+                                }
+                            ],
+                            "field_validation": [],
+                            "field_id": "S-266"
+                        }
+                    ]
+                },
+                {
+                    "emr_application_body_id": "B-39",
+                    "fk_emr_application_id": 31,
+                    "order_id": 3,
+                    "fk_emr_form_element_tag_id": null,
+                    "element_tag": "footer",
+                    "sections": [
+                        {
+                            "emr_application_body_id": 39,
+                            "fk_emr_application_id": 31,
+                            "body_order": 0,
+                            "body_element_tag": "div",
+                            "element_id": 0,
+                            "child_array": "267",
+                            "parent_id": 0,
+                            "attributes": [],
+                            "field_validation": [],
+                            "field_id": ""
+                        },
+                        {
+                            "emr_application_body_id": 39,
+                            "fk_emr_application_id": 31,
+                            "body_order": 0,
+                            "body_element_tag": "footer",
+                            "element_id": 267,
+                            "child_array": "268,269,270",
+                            "parent_id": 0,
+                            "attributes": [],
+                            "field_validation": [],
+                            "field_id": "S-267"
+                        },
+                        {
+                            "emr_application_body_id": 39,
+                            "fk_emr_application_id": 31,
+                            "body_order": 1,
+                            "body_element_tag": "hr",
+                            "element_id": 268,
+                            "child_array": "",
+                            "parent_id": 267,
+                            "attributes": [],
+                            "field_validation": [],
+                            "field_id": "S-268"
+                        },
+                        {
+                            "emr_application_body_id": 39,
+                            "fk_emr_application_id": 31,
+                            "body_order": 2,
+                            "body_element_tag": "p",
+                            "element_id": 269,
+                            "child_array": "",
+                            "parent_id": 267,
+                            "attributes": [
+                                {
+                                    "emr_application_id": 269,
+                                    "element_id": "S-269",
+                                    "attribute_desc": "innerText",
+                                    "attribute_value": "&copy; 2023 Fire Department, City of New York"
+                                }
+                            ],
+                            "field_validation": [],
+                            "field_id": "S-269"
+                        },
+                        {
+                            "emr_application_body_id": 39,
+                            "fk_emr_application_id": 31,
+                            "body_order": 3,
+                            "body_element_tag": "p",
+                            "element_id": 270,
+                            "child_array": "",
+                            "parent_id": 267,
+                            "attributes": [
+                                {
+                                    "emr_application_id": 270,
+                                    "element_id": "S-270",
+                                    "attribute_desc": "innerText",
+                                    "attribute_value": "09-05-2023"
+                                }
+                            ],
+                            "field_validation": [],
+                            "field_id": "S-270"
+                        }
+                    ]
+                }
+            ],
+            "emr_application_id": 31,
+            "unit": "BHS",
+            "application_description": "BHS Doc AI File Load- PFT"
+        }
+    ]
+}

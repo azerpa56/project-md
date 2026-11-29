@@ -1,0 +1,34 @@
+{
+    "apps":{
+        "getAppByDomain": "http://localhost:8080/app/{domain}",
+        "getAppById": "http://localhost:8080/app/app-id/{appId}",
+        "createApp": "http://localhost:8080/app/create",
+        "put": "http://localhost:8080/app/update"
+    },
+
+    "customer":{
+        "getCustomerById": "http://localhost:8080/customer/{customerId}",
+        "getCustomers": "http://localhost:8080/customer/get",
+        "getAppCustomers": "http://localhost:8080/app/customer/{customerId}",
+        "post": "http://localhost:8080/customer/create",
+        "getEmail": "http://localhost:8080/customer/getEmail/{email}"
+    },
+
+    "elements":{
+        "getElement": "http://localhost:8080/element/list"
+    },
+
+    "attributes":{
+        "get": "http://localhost:8080/attribute/get"
+    },
+
+    "dataTypeIds":{
+        "get": "http://localhost:8080/data-type/get"
+    },
+
+    "masterTables":{
+        "getMasterTables": "http://localhost:8080/master/values/{domainCompileApp}",
+        "post": "/api/masterTables",
+        "put": "/api/masterTables/{masterTableId}"
+    }
+}

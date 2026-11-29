@@ -1,0 +1,82 @@
+/* components/Footer.module.css */
+
+.footer {
+    background-color: #333;
+    color: #f8f8f8;
+    padding: 2rem 0;
+    font-size: 0.9rem;
+    width: 100%; /* Ensure it spans the full width */
+  }
+  
+  .container {
+    max-width: 1200px; /* Use a pixel value for max-width */
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+  
+  .section {
+    margin-bottom: 1.5rem;
+    min-width: 200px; /* Ensure sections don't collapse too much */
+  }
+  
+  .section h3 {
+    color: #eee;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #555;
+    padding-bottom: 0.5rem;
+  }
+  
+  .section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .section ul li {
+    margin-bottom: 0.5rem;
+  }
+  
+  .section a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  .section a:hover {
+    color: #007bff;
+  }
+  
+  .copyright {
+    text-align: center;
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid #555;
+    width: 100%;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .container {
+      padding: 0 1rem;
+      flex-direction: column; /* Stack sections on smaller screens */
+      align-items: center;
+      text-align: center;
+    }
+  
+    .section {
+      min-width: auto;
+      width: 80%;
+      margin-bottom: 2rem;
+    }
+  
+    .section h3 {
+      text-align: center;
+    }
+  
+    .copyright {
+      font-size: 0.8rem;
+    }
+  }

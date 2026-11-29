@@ -1,0 +1,113 @@
+/* app/edit-create/edit-create.module.css */
+.editCreateContainer {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f4f4f4; /* Light background for the page */
+  }
+  
+  .mainContent {
+    display: flex;
+    flex-grow: 1;
+  }
+  
+  /* Sidebar styles (adjust as needed) */
+  .sidebar {
+    width: 280px; /* Wider sidebar for more controls */
+    background-color: #f0f0f0;
+    padding: 25px;
+    border-right: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .sidebar h3 {
+    margin-top: 0;
+    color: #333;
+    font-size: 1.2rem;
+  }
+  
+  .sidebar label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #555;
+  }
+  
+  .sidebar select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    color: #333;
+  }
+  
+  .sidebar button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.2s ease-in-out;
+  }
+  
+  .sidebar button:hover {
+    background-color: #0056b3;
+  }
+  
+  /* AI Assistant styles (adjust as needed) */
+  .aiAssistant {
+    width: 320px; /* Wider AI assistant */
+    background-color: #f9f9f9;
+    padding: 25px;
+    border-left: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .aiAssistant h3 {
+    margin-top: 0;
+    color: #333;
+    font-size: 1.2rem;
+  }
+  
+  .aiAssistant textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    color: #333;
+  }
+  
+  .aiAssistant button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.2s ease-in-out;
+  }
+  
+  .aiAssistant button:hover {
+    background-color: #0056b3;
+  }
+  
+  .aiAssistant .aiResponse {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    background-color: white;
+    font-size: 0.95rem;
+    color: #555;
+  }

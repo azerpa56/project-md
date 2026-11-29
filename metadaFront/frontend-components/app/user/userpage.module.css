@@ -1,0 +1,204 @@
+/* app/user/user.module.css */
+
+.dashboardContainer {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+    padding: 20px;
+  }
+  
+  
+  .appsContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .appsContainer h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 15px;
+  }
+  
+  .createAppButton {
+    background-color: #007bff; /* Use your success color */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .createAppButton:hover {
+    background-color: #0056b3;
+  }
+  
+  .appsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 960px;
+  }
+  
+  .appCard {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  .appDetails {
+    margin-bottom: 10px;
+  }
+  
+  .appName {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+  }
+  
+  .appStatus {
+    font-size: 0.9rem;
+    color: #777;
+  }
+  
+  .appActions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+  }
+  
+  .actionButton {
+    background-color: #f0f0f0;
+    color: #333;
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease;
+  }
+  
+  .actionButton:hover {
+    background-color: #e0e0e0;
+  }
+  
+  /* Style for inactive app's activate button */
+  .appCard .appActions .actionButton:first-child {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+  }
+  
+  .appCard .appActions .actionButton:first-child:hover {
+    background-color: #0056b3;
+  }
+
+
+.appCard.clickable {
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+  }
+  
+  .appCard.clickable:hover {
+    background-color: #e9ecef; /* A light gray on hover */
+  }
+  
+  /* Ensure actions are still visible and interactive */
+  .appCard.clickable .appActions {
+    pointer-events: auto; /* Make sure buttons inside are clickable */
+  }
+  
+  .appCard.clickable .appActions button {
+    cursor: pointer; /* Ensure button cursors are visible */
+  }
+
+  .appsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Adjust minmax as needed */
+    gap: 15px; /* Adjust gap for spacing between cards */
+    width: 100%;
+    max-width: 960px; /* Keep the maximum width if you want */
+    margin-top: 20px; /* Add some top margin to the grid */
+  }
+  
+  .appCard {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  .appDetails {
+    margin-bottom: 10px;
+  }
+  
+  .appName {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+  }
+  
+  .appStatus {
+    font-size: 0.85rem;
+    color: #777;
+  }
+  
+  .appActions {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+    margin-top: 10px; /* Add some top margin for the buttons */
+  }
+  
+  .actionButton {
+    background-color: #f0f0f0;
+    color: #333;
+    border: 1px solid #ccc;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    transition: background-color 0.3s ease;
+  }
+  
+  .actionButton:hover {
+    background-color: #e0e0e0;
+  }
+  
+  .appCard.clickable {
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+  }
+  
+  .appCard.clickable:hover {
+    background-color: #e9ecef;
+  }
+  
+  .appCard.clickable .appActions {
+    pointer-events: auto;
+  }
+  
+  .appCard.clickable .appActions button {
+    cursor: pointer;
+  }
+  
+  /* Adjust for smaller screens if needed */
+  @media (max-width: 600px) {
+    .appsGrid {
+      grid-template-columns: 1fr; /* Stack cards on smaller screens */
+    }
+  }

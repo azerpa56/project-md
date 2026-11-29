@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'MyFont';
+  src: url('../../public/arial_rounded.ttf') format('truetype');
+  font-style: normal;
+  font-weight: normal;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: black;
+  font-family: 'MyFont', sans-serif;
+}

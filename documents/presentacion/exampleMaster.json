@@ -1,0 +1,101 @@
+{
+  "app_status": true,
+  "app_title": "ejemplo",
+  "app_domain": "example.com",
+  "customer_name": "ALEJANDRO",
+  "sections": [
+    {
+      "element_id": 1,
+      "attributes": [
+        {
+          "attributeId": 55,
+          "attributeName": "id",
+          "attributeValue": "1"
+        },
+        {
+          "attributeId": 56,
+          "attributeName": "style",
+          "attributeValue": "{background=#4120e8, width=100px, height=500px}"
+        },
+        {
+          "attributeId": 57,
+          "attributeName": "innerText",
+          "attributeValue": ""
+        }
+      ],
+      "element_children": [],
+      "element_name": "div"
+    },
+    {
+      "element_id": 2,
+      "attributes": [
+        {
+          "attributeId": 58,
+          "attributeName": "id",
+          "attributeValue": "2"
+        },
+        {
+          "attributeId": 59,
+          "attributeName": "style",
+          "attributeValue": "{transform=translateX(800px) translateY(1px), background=#3712ef, width=100px, height=500px}"
+        },
+        {
+          "attributeId": 60,
+          "attributeName": "style",
+          "attributeValue": "{width=100px, height=500px}"
+        },
+        {
+          "attributeId": 61,
+          "attributeName": "innerText",
+          "attributeValue": ""
+        }
+      ],
+      "element_children": [],
+      "element_name": "div"
+    },
+    {
+      "element_id": 3,
+      "attributes": [
+        {
+          "attributeId": 63,
+          "attributeName": "style",
+          "attributeValue": "{transform=translateX(250px) translateY(1px)}"
+        },
+        {
+          "attributeId": 64,
+          "attributeName": "innerText",
+          "attributeValue": "example"
+        },
+        {
+          "attributeId": 62,
+          "attributeName": "id",
+          "attributeValue": "3"
+        }
+      ],
+      "element_children": [],
+      "element_name": "h1"
+    },
+    {
+      "element_id": 4,
+      "attributes": [
+        {
+          "attributeId": 65,
+          "attributeName": "id",
+          "attributeValue": "4"
+        },
+        {
+          "attributeId": 66,
+          "attributeName": "style",
+          "attributeValue": "{transform=translateX(250px) translateY(30px)}"
+        },
+        {
+          "attributeId": 67,
+          "attributeName": "innerText",
+          "attributeValue": "This app is create as second example"
+        }
+      ],
+      "element_children": [],
+      "element_name": "p"
+    }
+  ]
+}

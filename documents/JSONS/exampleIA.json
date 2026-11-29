@@ -1,0 +1,130 @@
+{
+    "tittle":"alert",
+    "domain":"alert.com",
+    "status": true,
+    "values":[ 
+      {
+        "tables":{
+          "tablesId":3
+        },
+        "entityId":8,
+        "objectId":1,
+        "attribute":{
+          "attributeId":18
+        },
+        "dataTypeTableId": {
+            "dataTypeId": 1,
+            "type": "string_table"
+        },
+        "value": 1 
+      },
+          {
+      "tables":{
+        "tablesId":3
+      },
+      "entityId":8,
+      "objectId":1,
+      "attribute":{
+        "attributeId":51
+      },
+      "dataTypeTableId": {
+          "dataTypeId": 1,
+          "type": "string_table"
+      },
+      "value": "hello world"
+      },
+          {
+      "tables":{
+        "tablesId":3
+      },
+      "entityId":8,
+      "objectId":3,
+      "attribute":{
+        "attributeId":45
+      },
+      "dataTypeTableId": {
+          "dataTypeId": 1,
+          "type": "string_table"
+      },
+      "value": "background=#563ae3, transform=translateX(500px) translateY(5px)"
+      },
+      {
+      "tables":{
+        "tablesId":3
+      },
+      "entityId":1,
+      "objectId":2,
+      "attribute":{
+        "attributeId":18
+      },
+      "dataTypeTableId": {
+          "dataTypeId": 1,
+          "type": "string_table"
+      },
+      "value": 2
+      },
+              {
+      "tables":{
+        "tablesId":3
+      },
+      "entityId":3,
+      "objectId":3,
+      "attribute":{
+        "attributeId":18
+      },
+      "dataTypeTableId": {
+          "dataTypeId": 1,
+          "type": "string_table"
+      },
+      "value": 3
+      },
+              {
+      "tables":{
+        "tablesId":3
+      },
+      "entityId":3,
+      "objectId":3,
+      "attribute":{
+        "attributeId":30
+      },
+      "dataTypeTableId": {
+          "dataTypeId": 2,
+          "type": "number_table"
+      },
+      "value": 2
+      },
+              {
+      "tables":{
+        "tablesId":3
+      },
+      "entityId":3,
+      "objectId":3,
+      "attribute":{
+        "attributeId":51
+      },
+      "dataTypeTableId": {
+          "dataTypeId": 1,
+          "type": "string_table"
+      },
+      "value": "click"
+      },
+              {
+      "tables":{
+        "tablesId":3
+      },
+      "entityId":3,
+      "objectId":3,
+      "attribute":{
+        "attributeId":52
+      },
+      "dataTypeTableId": {
+          "dataTypeId": 5, 
+          "type": "clob_table"
+      },
+      "value": "alert('¡Botón presionado!');"
+      }
+    ],
+    "customer":{ 
+      "customerId":1 
+    }
+  }

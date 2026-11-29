@@ -1,0 +1,3998 @@
+{
+   "eform": [
+      {
+         "html": [
+            {
+               "emr_application_body_id": "B-27",
+               "fk_emr_application_id": 25,
+               "order_id": 1,
+               "fk_emr_form_element_tag_id": null,
+               "element_tag": "nav",
+               "sections": [
+                  {
+                     "emr_application_body_id": 27,
+                     "fk_emr_application_id": 25,
+                     "body_order": 0,
+                     "body_element_tag": "div",
+                     "element_id": 0,
+                     "child_array": "192",
+                     "parent_id": 0,
+                     "attributes": [],
+                     "field_validation": [],
+                     "field_id": ""
+                  },
+                  {
+                     "emr_application_body_id": 27,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "div",
+                     "element_id": 192,
+                     "child_array": "193",
+                     "parent_id": 0,
+                     "attributes": [
+                        {
+                           "emr_application_id": 192,
+                           "element_id": "S-192",
+                           "attribute_desc": "className",
+                           "attribute_value": "red-background"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-192"
+                  },
+                  {
+                     "emr_application_body_id": 27,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "nav",
+                     "element_id": 193,
+                     "child_array": "194",
+                     "parent_id": 192,
+                     "attributes": [
+                        {
+                           "emr_application_id": 193,
+                           "element_id": "S-193",
+                           "attribute_desc": "className",
+                           "attribute_value": "navbar navbar-light red-background"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-193"
+                  },
+                  {
+                     "emr_application_body_id": 27,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "div",
+                     "element_id": 194,
+                     "child_array": "195",
+                     "parent_id": 193,
+                     "attributes": [
+                        {
+                           "emr_application_id": 194,
+                           "element_id": "S-194",
+                           "attribute_desc": "className",
+                           "attribute_value": "container-fluid justify-content-between"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-194"
+                  },
+                  {
+                     "emr_application_body_id": 27,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "a",
+                     "element_id": 195,
+                     "child_array": "196,197",
+                     "parent_id": 194,
+                     "attributes": [
+                        {
+                           "emr_application_id": 195,
+                           "element_id": "S-195",
+                           "attribute_desc": "className",
+                           "attribute_value": "navbar-brand ml-4\" href=\"#"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-195"
+                  },
+                  {
+                     "emr_application_body_id": 27,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "img",
+                     "element_id": 196,
+                     "child_array": "",
+                     "parent_id": 195,
+                     "attributes": [
+                        {
+                           "emr_application_id": 196,
+                           "element_id": "S-196",
+                           "attribute_desc": "src",
+                           "attribute_value": "./logo.png"
+                        },
+                        {
+                           "emr_application_id": 196,
+                           "element_id": "S-196",
+                           "attribute_desc": "width",
+                           "attribute_value": "50"
+                        },
+                        {
+                           "emr_application_id": 196,
+                           "element_id": "S-196",
+                           "attribute_desc": "height",
+                           "attribute_value": "50"
+                        },
+                        {
+                           "emr_application_id": 196,
+                           "element_id": "S-196",
+                           "attribute_desc": "className",
+                           "attribute_value": "d-inline-block align-text-bottom"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-196"
+                  },
+                  {
+                     "emr_application_body_id": 27,
+                     "fk_emr_application_id": 25,
+                     "body_order": 2,
+                     "body_element_tag": "span",
+                     "element_id": 197,
+                     "child_array": "",
+                     "parent_id": 195,
+                     "attributes": [
+                        {
+                           "emr_application_id": 197,
+                           "element_id": "S-197",
+                           "attribute_desc": "className",
+                           "attribute_value": "nav-text align-text-middle pl-2"
+                        },
+                        {
+                           "emr_application_id": 197,
+                           "element_id": "S-197",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Flu Consent"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-197"
+                  }
+               ]
+            },
+            {
+               "emr_application_body_id": "B-28",
+               "fk_emr_application_id": 25,
+               "order_id": 2,
+               "fk_emr_form_element_tag_id": null,
+               "element_tag": "body",
+               "sections": [
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 0,
+                     "body_element_tag": "div",
+                     "element_id": 0,
+                     "child_array": "135",
+                     "parent_id": 0,
+                     "attributes": [],
+                     "field_validation": [],
+                     "field_id": ""
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "p",
+                     "element_id": 135,
+                     "child_array": "",
+                     "parent_id": 0,
+                     "attributes": [
+                        {
+                           "emr_application_id": 135,
+                           "element_id": "S-135",
+                           "attribute_desc": "className",
+                           "attribute_value": "container"
+                        },
+                        {
+                           "emr_application_id": 135,
+                           "element_id": "S-135",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Oops, something went wrong.."
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-135"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "div",
+                     "element_id": 81,
+                     "child_array": "130,132",
+                     "parent_id": 135,
+                     "attributes": [
+                        {
+                           "emr_application_id": 81,
+                           "element_id": "S-81",
+                           "attribute_desc": "className",
+                           "attribute_value": "row mt-4"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-81"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "div",
+                     "element_id": 130,
+                     "child_array": "98,204",
+                     "parent_id": 81,
+                     "attributes": [
+                        {
+                           "emr_application_id": 130,
+                           "element_id": "S-130",
+                           "attribute_desc": "className",
+                           "attribute_value": "col-5"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-130"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "label",
+                     "element_id": 98,
+                     "child_array": "",
+                     "parent_id": 130,
+                     "attributes": [
+                        {
+                           "emr_application_id": 98,
+                           "element_id": "F-98",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        },
+                        {
+                           "emr_application_id": 98,
+                           "element_id": "F-98",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-130"
+                        },
+                        {
+                           "emr_application_id": 98,
+                           "element_id": "F-98",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "POD LOCATION"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-98"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 0,
+                     "body_element_tag": "select",
+                     "element_id": 204,
+                     "child_array": "990,991,992,993,994,995",
+                     "parent_id": 130,
+                     "attributes": [
+                        {
+                           "emr_application_id": 204,
+                           "element_id": "S-204",
+                           "attribute_desc": "disabled",
+                           "attribute_value": "1"
+                        },
+                        {
+                           "emr_application_id": 204,
+                           "element_id": "S-204",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-select"
+                        },
+                        {
+                           "emr_application_id": 204,
+                           "element_id": "S-204",
+                           "attribute_desc": "url_parameter",
+                           "attribute_value": "param1"
+                        },
+                        {
+                           "emr_application_id": 204,
+                           "element_id": "S-204",
+                           "attribute_desc": "id",
+                           "attribute_value": "F-99"
+                        },
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "S-204",
+                           "attribute_desc": "json_field",
+                           "attribute_value": ""
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 5,
+                           "fk_emr_appl_body_section_id": 5,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "S-204"
+                        }
+                     ],
+                     "field_id": "S-204"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 63,
+                     "body_element_tag": "option",
+                     "element_id": 990,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-99",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "9 Metrotech"
+                        },
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-99",
+                           "attribute_desc": "value",
+                           "attribute_value": "POD_LOC_1"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-99"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 63,
+                     "body_element_tag": "option",
+                     "element_id": 991,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-99",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Fort Totten"
+                        },
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-99",
+                           "attribute_desc": "value",
+                           "attribute_value": "POD_LOC_2"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-99"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 63,
+                     "body_element_tag": "option",
+                     "element_id": 992,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-99",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Randalls Island"
+                        },
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-99",
+                           "attribute_desc": "value",
+                           "attribute_value": "POD_LOC_3"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-99"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 63,
+                     "body_element_tag": "option",
+                     "element_id": 993,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-99",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Seaview EMS Station 22"
+                        },
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-99",
+                           "attribute_desc": "value",
+                           "attribute_value": "POD_LOC_4"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-99"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 63,
+                     "body_element_tag": "option",
+                     "element_id": 994,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-99",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Bronx Borough Command "
+                        },
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-99",
+                           "attribute_desc": "value",
+                           "attribute_value": "POD_LOC_5"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-99"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 63,
+                     "body_element_tag": "option",
+                     "element_id": 995,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-99",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Queens - Fleet Shops "
+                        },
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-99",
+                           "attribute_desc": "value",
+                           "attribute_value": "POD_LOC_6"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-99"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 2,
+                     "body_element_tag": "lov",
+                     "element_id": 99,
+                     "child_array": "",
+                     "parent_id": 204,
+                     "attributes": [
+                        {
+                           "emr_application_id": 99,
+                           "element_id": "F-99",
+                           "attribute_desc": "URL_API",
+                           "attribute_value": "https://apidev.fdnycloud.org/api/eform/common/podLocation"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 1,
+                           "fk_emr_appl_body_section_id": 1,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-99"
+                        }
+                     ],
+                     "field_id": "F-99"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 2,
+                     "body_element_tag": "div",
+                     "element_id": 132,
+                     "child_array": "100,101",
+                     "parent_id": 81,
+                     "attributes": [
+                        {
+                           "emr_application_id": 132,
+                           "element_id": "S-132",
+                           "attribute_desc": "className",
+                           "attribute_value": "col-5"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-132"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 3,
+                     "body_element_tag": "label",
+                     "element_id": 100,
+                     "child_array": "",
+                     "parent_id": 132,
+                     "attributes": [
+                        {
+                           "emr_application_id": 100,
+                           "element_id": "F-100",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        },
+                        {
+                           "emr_application_id": 100,
+                           "element_id": "F-100",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-132"
+                        },
+                        {
+                           "emr_application_id": 100,
+                           "element_id": "F-100",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "LAST 4 SSN#"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-100"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 4,
+                     "body_element_tag": "input",
+                     "element_id": 101,
+                     "child_array": "",
+                     "parent_id": 132,
+                     "attributes": [
+                        {
+                           "emr_application_id": 101,
+                           "element_id": "F-101",
+                           "attribute_desc": "json_field",
+                           "attribute_value": "7181"
+                        },
+                        {
+                           "emr_application_id": 101,
+                           "element_id": "F-101",
+                           "attribute_desc": "disabled",
+                           "attribute_value": "1"
+                        },
+                        {
+                           "emr_application_id": 101,
+                           "element_id": "F-101",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-control"
+                        },
+                        {
+                           "emr_application_id": 101,
+                           "element_id": "F-101",
+                           "attribute_desc": "name",
+                           "attribute_value": "S-132"
+                        },
+                        {
+                           "emr_application_id": 101,
+                           "element_id": "F-101",
+                           "attribute_desc": "id",
+                           "attribute_value": "LAST 4 SSN#"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 2,
+                           "fk_emr_appl_body_section_id": 2,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-101"
+                        }
+                     ],
+                     "field_id": "F-101"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "div",
+                     "element_id": 82,
+                     "child_array": "133,134",
+                     "parent_id": 135,
+                     "attributes": [
+                        {
+                           "emr_application_id": 82,
+                           "element_id": "S-82",
+                           "attribute_desc": "className",
+                           "attribute_value": "row mt-4"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-82"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "div",
+                     "element_id": 133,
+                     "child_array": "102,103",
+                     "parent_id": 82,
+                     "attributes": [
+                        {
+                           "emr_application_id": 133,
+                           "element_id": "S-133",
+                           "attribute_desc": "className",
+                           "attribute_value": "col-5"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-133"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 2,
+                     "body_element_tag": "div",
+                     "element_id": 134,
+                     "child_array": "104,105",
+                     "parent_id": 82,
+                     "attributes": [
+                        {
+                           "emr_application_id": 134,
+                           "element_id": "S-134",
+                           "attribute_desc": "className",
+                           "attribute_value": "col-5"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-134"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "label",
+                     "element_id": 102,
+                     "child_array": "",
+                     "parent_id": 133,
+                     "attributes": [
+                        {
+                           "emr_application_id": 102,
+                           "element_id": "F-102",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        },
+                        {
+                           "emr_application_id": 102,
+                           "element_id": "F-102",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-133"
+                        },
+                        {
+                           "emr_application_id": 102,
+                           "element_id": "F-102",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "NAME"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-102"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 2,
+                     "body_element_tag": "input",
+                     "element_id": 103,
+                     "child_array": "",
+                     "parent_id": 133,
+                     "attributes": [
+                        {
+                           "emr_application_id": 103,
+                           "element_id": "F-103",
+                           "attribute_desc": "json_field",
+                           "attribute_value": "BETANCOURT, FERNANDO J"
+                        },
+                        {
+                           "emr_application_id": 103,
+                           "element_id": "F-103",
+                           "attribute_desc": "disabled",
+                           "attribute_value": "1"
+                        },
+                        {
+                           "emr_application_id": 103,
+                           "element_id": "F-103",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-control"
+                        },
+                        {
+                           "emr_application_id": 103,
+                           "element_id": "F-103",
+                           "attribute_desc": "name",
+                           "attribute_value": "S-133"
+                        },
+                        {
+                           "emr_application_id": 103,
+                           "element_id": "F-103",
+                           "attribute_desc": "id",
+                           "attribute_value": "NAME"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 3,
+                           "fk_emr_appl_body_section_id": 3,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-103"
+                        }
+                     ],
+                     "field_id": "F-103"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 3,
+                     "body_element_tag": "label",
+                     "element_id": 104,
+                     "child_array": "",
+                     "parent_id": 134,
+                     "attributes": [
+                        {
+                           "emr_application_id": 104,
+                           "element_id": "F-104",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        },
+                        {
+                           "emr_application_id": 104,
+                           "element_id": "F-104",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-134"
+                        },
+                        {
+                           "emr_application_id": 104,
+                           "element_id": "F-104",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "REFERENCE NUMBER"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-104"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 4,
+                     "body_element_tag": "input",
+                     "element_id": 105,
+                     "child_array": "",
+                     "parent_id": 134,
+                     "attributes": [
+                        {
+                           "emr_application_id": 105,
+                           "element_id": "F-105",
+                           "attribute_desc": "json_field",
+                           "attribute_value": "N000927"
+                        },
+                        {
+                           "emr_application_id": 105,
+                           "element_id": "F-105",
+                           "attribute_desc": "disabled",
+                           "attribute_value": "1"
+                        },
+                        {
+                           "emr_application_id": 105,
+                           "element_id": "F-105",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-control\n"
+                        },
+                        {
+                           "emr_application_id": 105,
+                           "element_id": "F-105",
+                           "attribute_desc": "name",
+                           "attribute_value": "S-134"
+                        },
+                        {
+                           "emr_application_id": 105,
+                           "element_id": "F-105",
+                           "attribute_desc": "id",
+                           "attribute_value": "REFERENCE NUMBER"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-105"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "div",
+                     "element_id": 83,
+                     "child_array": "106,1070,1071,282,2830,2831,284,2850,2851",
+                     "parent_id": 135,
+                     "attributes": [
+                        {
+                           "emr_application_id": 83,
+                           "element_id": "S-83",
+                           "attribute_desc": "className",
+                           "attribute_value": "row mt-4 container"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-83"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "label",
+                     "element_id": 106,
+                     "child_array": "",
+                     "parent_id": 83,
+                     "attributes": [
+                        {
+                           "emr_application_id": 106,
+                           "element_id": "F-106",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        },
+                        {
+                           "emr_application_id": 106,
+                           "element_id": "F-106",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-83"
+                        },
+                        {
+                           "emr_application_id": 106,
+                           "element_id": "F-106",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Do you wish to Decline the vaccine?"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-106"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 107,
+                     "body_element_tag": "div",
+                     "element_id": 1070,
+                     "child_array": "2100,3101",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-2 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "2,3"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 9,
+                           "fk_emr_appl_body_section_id": 9,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-107"
+                        }
+                     ],
+                     "field_id": "F-107"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 2,
+                     "body_element_tag": "input",
+                     "element_id": 2100,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-107",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-1"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 9,
+                           "fk_emr_appl_body_section_id": 9,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-107"
+                        }
+                     ],
+                     "field_id": "F-107"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 3,
+                     "body_element_tag": "label",
+                     "element_id": 3101,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-107",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Yes"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 9,
+                           "fk_emr_appl_body_section_id": 9,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-107"
+                        }
+                     ],
+                     "field_id": "F-107"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 107,
+                     "body_element_tag": "div",
+                     "element_id": 1071,
+                     "child_array": "2102,3103",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-2 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "2,3"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 9,
+                           "fk_emr_appl_body_section_id": 9,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-107"
+                        }
+                     ],
+                     "field_id": "F-107"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 2,
+                     "body_element_tag": "input",
+                     "element_id": 2102,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-107",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-2"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 9,
+                           "fk_emr_appl_body_section_id": 9,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-107"
+                        }
+                     ],
+                     "field_id": "F-107"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 3,
+                     "body_element_tag": "label",
+                     "element_id": 3103,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-107",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "No"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 9,
+                           "fk_emr_appl_body_section_id": 9,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-107"
+                        }
+                     ],
+                     "field_id": "F-107"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 2,
+                     "body_element_tag": "lov",
+                     "element_id": 107,
+                     "child_array": "",
+                     "parent_id": 83,
+                     "attributes": [
+                        {
+                           "emr_application_id": 107,
+                           "element_id": "F-107",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-control col-4"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 9,
+                           "fk_emr_appl_body_section_id": 9,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-107"
+                        }
+                     ],
+                     "field_id": "F-107"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "label",
+                     "element_id": 282,
+                     "child_array": "",
+                     "parent_id": 83,
+                     "attributes": [
+                        {
+                           "emr_application_id": 282,
+                           "element_id": "F-282",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-83"
+                        },
+                        {
+                           "emr_application_id": 282,
+                           "element_id": "F-282",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Do you wish to Decline the vaccine (already vaccinated)?"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-282"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 283,
+                     "body_element_tag": "div",
+                     "element_id": 2830,
+                     "child_array": "78104,79105",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-2 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "78,79"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 23,
+                           "fk_emr_appl_body_section_id": 23,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-283"
+                        }
+                     ],
+                     "field_id": "F-283"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 78,
+                     "body_element_tag": "input",
+                     "element_id": 78104,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-283",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-54"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 23,
+                           "fk_emr_appl_body_section_id": 23,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-283"
+                        }
+                     ],
+                     "field_id": "F-283"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 79,
+                     "body_element_tag": "label",
+                     "element_id": 79105,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-283",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Yes"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 23,
+                           "fk_emr_appl_body_section_id": 23,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-283"
+                        }
+                     ],
+                     "field_id": "F-283"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 283,
+                     "body_element_tag": "div",
+                     "element_id": 2831,
+                     "child_array": "78106,79107",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-2 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "78,79"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 23,
+                           "fk_emr_appl_body_section_id": 23,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-283"
+                        }
+                     ],
+                     "field_id": "F-283"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 78,
+                     "body_element_tag": "input",
+                     "element_id": 78106,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-283",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-55"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 23,
+                           "fk_emr_appl_body_section_id": 23,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-283"
+                        }
+                     ],
+                     "field_id": "F-283"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 79,
+                     "body_element_tag": "label",
+                     "element_id": 79107,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-283",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "No"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 23,
+                           "fk_emr_appl_body_section_id": 23,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-283"
+                        }
+                     ],
+                     "field_id": "F-283"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 2,
+                     "body_element_tag": "lov",
+                     "element_id": 283,
+                     "child_array": "",
+                     "parent_id": 83,
+                     "attributes": [],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 23,
+                           "fk_emr_appl_body_section_id": 23,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-283"
+                        }
+                     ],
+                     "field_id": "F-283"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "label",
+                     "element_id": 284,
+                     "child_array": "",
+                     "parent_id": 83,
+                     "attributes": [
+                        {
+                           "emr_application_id": 284,
+                           "element_id": "F-284",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-83"
+                        },
+                        {
+                           "emr_application_id": 284,
+                           "element_id": "F-284",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Do you wish to Accept the vaccine? (Please answer all questions below)"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-284"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 285,
+                     "body_element_tag": "div",
+                     "element_id": 2850,
+                     "child_array": "81108,82109",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-2 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "81,82"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 24,
+                           "fk_emr_appl_body_section_id": 24,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-285"
+                        }
+                     ],
+                     "field_id": "F-285"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 81,
+                     "body_element_tag": "input",
+                     "element_id": 81108,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-285",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-56"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 24,
+                           "fk_emr_appl_body_section_id": 24,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-285"
+                        }
+                     ],
+                     "field_id": "F-285"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 82,
+                     "body_element_tag": "label",
+                     "element_id": 82109,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-285",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Yes"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 24,
+                           "fk_emr_appl_body_section_id": 24,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-285"
+                        }
+                     ],
+                     "field_id": "F-285"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 285,
+                     "body_element_tag": "div",
+                     "element_id": 2851,
+                     "child_array": "81110,82111",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-2 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "81,82"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 24,
+                           "fk_emr_appl_body_section_id": 24,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-285"
+                        }
+                     ],
+                     "field_id": "F-285"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 81,
+                     "body_element_tag": "input",
+                     "element_id": 81110,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-285",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-57"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 24,
+                           "fk_emr_appl_body_section_id": 24,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-285"
+                        }
+                     ],
+                     "field_id": "F-285"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 82,
+                     "body_element_tag": "label",
+                     "element_id": 82111,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-285",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "No"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 24,
+                           "fk_emr_appl_body_section_id": 24,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-285"
+                        }
+                     ],
+                     "field_id": "F-285"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 2,
+                     "body_element_tag": "lov",
+                     "element_id": 285,
+                     "child_array": "",
+                     "parent_id": 83,
+                     "attributes": [],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 24,
+                           "fk_emr_appl_body_section_id": 24,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-285"
+                        }
+                     ],
+                     "field_id": "F-285"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "div",
+                     "element_id": 84,
+                     "child_array": "108,1090,1091,272,273",
+                     "parent_id": 135,
+                     "attributes": [
+                        {
+                           "emr_application_id": 84,
+                           "element_id": "S-84",
+                           "attribute_desc": "class",
+                           "attribute_value": "container"
+                        },
+                        {
+                           "emr_application_id": 84,
+                           "element_id": "S-84",
+                           "attribute_desc": "className",
+                           "attribute_value": "row mt-4 container"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-84"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "label",
+                     "element_id": 108,
+                     "child_array": "",
+                     "parent_id": 84,
+                     "attributes": [
+                        {
+                           "emr_application_id": 108,
+                           "element_id": "F-108",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        },
+                        {
+                           "emr_application_id": 108,
+                           "element_id": "F-108",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-84"
+                        },
+                        {
+                           "emr_application_id": 108,
+                           "element_id": "F-108",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Have you ever received the seasonal flu vaccine?"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-108"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 109,
+                     "body_element_tag": "div",
+                     "element_id": 1090,
+                     "child_array": "6112,7113",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-1 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "6,7"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-109"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 6,
+                     "body_element_tag": "input",
+                     "element_id": 6112,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-109",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-4"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-109"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 7,
+                     "body_element_tag": "label",
+                     "element_id": 7113,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-109",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Yes"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-109"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 109,
+                     "body_element_tag": "div",
+                     "element_id": 1091,
+                     "child_array": "6114,7115",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-1 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "6,7"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-109"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 6,
+                     "body_element_tag": "input",
+                     "element_id": 6114,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-109",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-5"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-109"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 7,
+                     "body_element_tag": "label",
+                     "element_id": 7115,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-109",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "No"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-109"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 2,
+                     "body_element_tag": "lov",
+                     "element_id": 109,
+                     "child_array": "",
+                     "parent_id": 84,
+                     "attributes": [
+                        {
+                           "emr_application_id": 109,
+                           "element_id": "F-109",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-control col-4"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-109"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 3,
+                     "body_element_tag": "label",
+                     "element_id": 272,
+                     "child_array": "",
+                     "parent_id": 84,
+                     "attributes": [
+                        {
+                           "emr_application_id": 272,
+                           "element_id": "F-272",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        },
+                        {
+                           "emr_application_id": 272,
+                           "element_id": "F-272",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-84"
+                        },
+                        {
+                           "emr_application_id": 272,
+                           "element_id": "F-272",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "If YES,In the past 12 months? When:"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-272"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 4,
+                     "body_element_tag": "input",
+                     "element_id": 273,
+                     "child_array": "",
+                     "parent_id": 84,
+                     "attributes": [
+                        {
+                           "emr_application_id": 273,
+                           "element_id": "F-273",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-control"
+                        },
+                        {
+                           "emr_application_id": 273,
+                           "element_id": "F-273",
+                           "attribute_desc": "name",
+                           "attribute_value": "S-84"
+                        },
+                        {
+                           "emr_application_id": 273,
+                           "element_id": "F-273",
+                           "attribute_desc": "id",
+                           "attribute_value": "If YES,In the past 12 months? When:"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-273"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "div",
+                     "element_id": 85,
+                     "child_array": "110,1110,1111,274,275",
+                     "parent_id": 135,
+                     "attributes": [
+                        {
+                           "emr_application_id": 85,
+                           "element_id": "S-85",
+                           "attribute_desc": "className",
+                           "attribute_value": "row mt-4 container"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-85"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "label",
+                     "element_id": 110,
+                     "child_array": "",
+                     "parent_id": 85,
+                     "attributes": [
+                        {
+                           "emr_application_id": 110,
+                           "element_id": "F-110",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        },
+                        {
+                           "emr_application_id": 110,
+                           "element_id": "F-110",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-85"
+                        },
+                        {
+                           "emr_application_id": 110,
+                           "element_id": "F-110",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Have you ever had a life-threatening reaction to a previous influenza vaccination?"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-110"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 111,
+                     "body_element_tag": "div",
+                     "element_id": 1110,
+                     "child_array": "9116,10117",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-1 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "9,10"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-111"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 9,
+                     "body_element_tag": "input",
+                     "element_id": 9116,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-111",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-6"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-111"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 10,
+                     "body_element_tag": "label",
+                     "element_id": 10117,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-111",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Yes"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-111"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 111,
+                     "body_element_tag": "div",
+                     "element_id": 1111,
+                     "child_array": "9118,10119",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-1 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "9,10"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-111"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 9,
+                     "body_element_tag": "input",
+                     "element_id": 9118,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-111",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-7"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-111"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 10,
+                     "body_element_tag": "label",
+                     "element_id": 10119,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-111",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "No"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-111"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 2,
+                     "body_element_tag": "lov",
+                     "element_id": 111,
+                     "child_array": "",
+                     "parent_id": 85,
+                     "attributes": [
+                        {
+                           "emr_application_id": 111,
+                           "element_id": "F-111",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-control col-4"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-111"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 3,
+                     "body_element_tag": "label",
+                     "element_id": 274,
+                     "child_array": "",
+                     "parent_id": 85,
+                     "attributes": [
+                        {
+                           "emr_application_id": 274,
+                           "element_id": "F-274",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        },
+                        {
+                           "emr_application_id": 274,
+                           "element_id": "F-274",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-85"
+                        },
+                        {
+                           "emr_application_id": 274,
+                           "element_id": "F-274",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "If YES, Describe:"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-274"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 4,
+                     "body_element_tag": "input",
+                     "element_id": 275,
+                     "child_array": "",
+                     "parent_id": 85,
+                     "attributes": [
+                        {
+                           "emr_application_id": 275,
+                           "element_id": "F-275",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-control"
+                        },
+                        {
+                           "emr_application_id": 275,
+                           "element_id": "F-275",
+                           "attribute_desc": "name",
+                           "attribute_value": "S-85"
+                        },
+                        {
+                           "emr_application_id": 275,
+                           "element_id": "F-275",
+                           "attribute_desc": "id",
+                           "attribute_value": "If YES, Describe:"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-275"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "div",
+                     "element_id": 86,
+                     "child_array": "112,1130,1131",
+                     "parent_id": 135,
+                     "attributes": [
+                        {
+                           "emr_application_id": 86,
+                           "element_id": "S-86",
+                           "attribute_desc": "className",
+                           "attribute_value": "row mt-4 container"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-86"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "label",
+                     "element_id": 112,
+                     "child_array": "",
+                     "parent_id": 86,
+                     "attributes": [
+                        {
+                           "emr_application_id": 112,
+                           "element_id": "F-112",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        },
+                        {
+                           "emr_application_id": 112,
+                           "element_id": "F-112",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-86"
+                        },
+                        {
+                           "emr_application_id": 112,
+                           "element_id": "F-112",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Are you allergic to LATEX?"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-112"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 113,
+                     "body_element_tag": "div",
+                     "element_id": 1130,
+                     "child_array": "12120,13121",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-1 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "12,13"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-113"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 12,
+                     "body_element_tag": "input",
+                     "element_id": 12120,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-113",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-8"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-113"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 13,
+                     "body_element_tag": "label",
+                     "element_id": 13121,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-113",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Yes"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-113"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 113,
+                     "body_element_tag": "div",
+                     "element_id": 1131,
+                     "child_array": "12122,13123",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-1 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "12,13"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-113"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 12,
+                     "body_element_tag": "input",
+                     "element_id": 12122,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-113",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-9"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-113"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 13,
+                     "body_element_tag": "label",
+                     "element_id": 13123,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-113",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "No"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-113"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 2,
+                     "body_element_tag": "lov",
+                     "element_id": 113,
+                     "child_array": "",
+                     "parent_id": 86,
+                     "attributes": [
+                        {
+                           "emr_application_id": 113,
+                           "element_id": "F-113",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-control col-4"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-113"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "div",
+                     "element_id": 87,
+                     "child_array": "114,1150,1151,276,277",
+                     "parent_id": 135,
+                     "attributes": [
+                        {
+                           "emr_application_id": 87,
+                           "element_id": "S-87",
+                           "attribute_desc": "className",
+                           "attribute_value": "row mt-4 container"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-87"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "label",
+                     "element_id": 114,
+                     "child_array": "",
+                     "parent_id": 87,
+                     "attributes": [
+                        {
+                           "emr_application_id": 114,
+                           "element_id": "F-114",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        },
+                        {
+                           "emr_application_id": 114,
+                           "element_id": "F-114",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-87"
+                        },
+                        {
+                           "emr_application_id": 114,
+                           "element_id": "F-114",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Do you currently have or recently had in the past 1 week,an acute respiratory/breathing disorder, active infection,illness, or fever?"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-114"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 115,
+                     "body_element_tag": "div",
+                     "element_id": 1150,
+                     "child_array": "15124,16125",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-1 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "15,16"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-115"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 15,
+                     "body_element_tag": "input",
+                     "element_id": 15124,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-115",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-10"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-115"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 16,
+                     "body_element_tag": "label",
+                     "element_id": 16125,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-115",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Yes"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-115"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 115,
+                     "body_element_tag": "div",
+                     "element_id": 1151,
+                     "child_array": "15126,16127",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-1 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "15,16"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-115"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 15,
+                     "body_element_tag": "input",
+                     "element_id": 15126,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-115",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-11"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-115"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 16,
+                     "body_element_tag": "label",
+                     "element_id": 16127,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-115",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "No"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-115"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 2,
+                     "body_element_tag": "lov",
+                     "element_id": 115,
+                     "child_array": "",
+                     "parent_id": 87,
+                     "attributes": [
+                        {
+                           "emr_application_id": 115,
+                           "element_id": "F-115",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-control col-4"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-115"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 3,
+                     "body_element_tag": "label",
+                     "element_id": 276,
+                     "child_array": "",
+                     "parent_id": 87,
+                     "attributes": [
+                        {
+                           "emr_application_id": 276,
+                           "element_id": "F-276",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        },
+                        {
+                           "emr_application_id": 276,
+                           "element_id": "F-276",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-87"
+                        },
+                        {
+                           "emr_application_id": 276,
+                           "element_id": "F-276",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "If YES, Explain:"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-276"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 4,
+                     "body_element_tag": "input",
+                     "element_id": 277,
+                     "child_array": "",
+                     "parent_id": 87,
+                     "attributes": [
+                        {
+                           "emr_application_id": 277,
+                           "element_id": "F-277",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-control"
+                        },
+                        {
+                           "emr_application_id": 277,
+                           "element_id": "F-277",
+                           "attribute_desc": "name",
+                           "attribute_value": "S-87"
+                        },
+                        {
+                           "emr_application_id": 277,
+                           "element_id": "F-277",
+                           "attribute_desc": "id",
+                           "attribute_value": "If YES, Explain:"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-277"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "div",
+                     "element_id": 88,
+                     "child_array": "116,1170,1171,1172,278,279",
+                     "parent_id": 135,
+                     "attributes": [
+                        {
+                           "emr_application_id": 88,
+                           "element_id": "S-88",
+                           "attribute_desc": "className",
+                           "attribute_value": "row mt-4 container"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-88"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "label",
+                     "element_id": 116,
+                     "child_array": "",
+                     "parent_id": 88,
+                     "attributes": [
+                        {
+                           "emr_application_id": 116,
+                           "element_id": "F-116",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        },
+                        {
+                           "emr_application_id": 116,
+                           "element_id": "F-116",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-88"
+                        },
+                        {
+                           "emr_application_id": 116,
+                           "element_id": "F-116",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Are you currently pregnant?"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-116"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 117,
+                     "body_element_tag": "div",
+                     "element_id": 1170,
+                     "child_array": "18128,19129",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-1 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "18,19"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-117"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 18,
+                     "body_element_tag": "input",
+                     "element_id": 18128,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-117",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-12"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-117"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 19,
+                     "body_element_tag": "label",
+                     "element_id": 19129,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-117",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Yes"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-117"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 117,
+                     "body_element_tag": "div",
+                     "element_id": 1171,
+                     "child_array": "18130,19131",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-1 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "18,19"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-117"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 18,
+                     "body_element_tag": "input",
+                     "element_id": 18130,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-117",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-13"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-117"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 19,
+                     "body_element_tag": "label",
+                     "element_id": 19131,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-117",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "No"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-117"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 117,
+                     "body_element_tag": "div",
+                     "element_id": 1172,
+                     "child_array": "18132,19133",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-1 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "18,19"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-117"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 18,
+                     "body_element_tag": "input",
+                     "element_id": 18132,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-117",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-53"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-117"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 19,
+                     "body_element_tag": "label",
+                     "element_id": 19133,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-117",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "N/A"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-117"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 2,
+                     "body_element_tag": "lov",
+                     "element_id": 117,
+                     "child_array": "",
+                     "parent_id": 88,
+                     "attributes": [
+                        {
+                           "emr_application_id": 117,
+                           "element_id": "F-117",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-control col-4"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-117"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 3,
+                     "body_element_tag": "label",
+                     "element_id": 278,
+                     "child_array": "",
+                     "parent_id": 88,
+                     "attributes": [
+                        {
+                           "emr_application_id": 278,
+                           "element_id": "F-278",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        },
+                        {
+                           "emr_application_id": 278,
+                           "element_id": "F-278",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-88"
+                        },
+                        {
+                           "emr_application_id": 278,
+                           "element_id": "F-278",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "If YES, has your healthcare provider advised you to have this vaccine? If NO, explain"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-278"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 4,
+                     "body_element_tag": "input",
+                     "element_id": 279,
+                     "child_array": "",
+                     "parent_id": 88,
+                     "attributes": [
+                        {
+                           "emr_application_id": 279,
+                           "element_id": "F-279",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-control"
+                        },
+                        {
+                           "emr_application_id": 279,
+                           "element_id": "F-279",
+                           "attribute_desc": "name",
+                           "attribute_value": "S-88"
+                        },
+                        {
+                           "emr_application_id": 279,
+                           "element_id": "F-279",
+                           "attribute_desc": "id",
+                           "attribute_value": "If YES, has your healthcare provider advised you to have this vaccine? If NO, explain"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-279"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "div",
+                     "element_id": 89,
+                     "child_array": "118,1190,1191,280,281",
+                     "parent_id": 135,
+                     "attributes": [
+                        {
+                           "emr_application_id": 89,
+                           "element_id": "S-89",
+                           "attribute_desc": "className",
+                           "attribute_value": "row mt-4 container"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-89"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "label",
+                     "element_id": 118,
+                     "child_array": "",
+                     "parent_id": 89,
+                     "attributes": [
+                        {
+                           "emr_application_id": 118,
+                           "element_id": "F-118",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        },
+                        {
+                           "emr_application_id": 118,
+                           "element_id": "F-118",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-89"
+                        },
+                        {
+                           "emr_application_id": 118,
+                           "element_id": "F-118",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Do you currently have an active neurological disorder or GBS (Guillain-Barre syndrome) within 6 weeks of a previous dose of any influenza vaccine?"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-118"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 119,
+                     "body_element_tag": "div",
+                     "element_id": 1190,
+                     "child_array": "21134,22135",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-1 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "21,22"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-119"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 21,
+                     "body_element_tag": "input",
+                     "element_id": 21134,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-119",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-14"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-119"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 22,
+                     "body_element_tag": "label",
+                     "element_id": 22135,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-119",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Yes"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-119"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 119,
+                     "body_element_tag": "div",
+                     "element_id": 1191,
+                     "child_array": "21136,22137",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-1 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "21,22"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-119"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 21,
+                     "body_element_tag": "input",
+                     "element_id": 21136,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-119",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-15"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-119"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 22,
+                     "body_element_tag": "label",
+                     "element_id": 22137,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-119",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "No"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-119"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 2,
+                     "body_element_tag": "lov",
+                     "element_id": 119,
+                     "child_array": "",
+                     "parent_id": 89,
+                     "attributes": [
+                        {
+                           "emr_application_id": 119,
+                           "element_id": "F-119",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-control col-4"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-119"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 3,
+                     "body_element_tag": "label",
+                     "element_id": 280,
+                     "child_array": "",
+                     "parent_id": 89,
+                     "attributes": [
+                        {
+                           "emr_application_id": 280,
+                           "element_id": "F-280",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        },
+                        {
+                           "emr_application_id": 280,
+                           "element_id": "F-280",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-89"
+                        },
+                        {
+                           "emr_application_id": 280,
+                           "element_id": "F-280",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "If YES, Explain:"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-280"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 4,
+                     "body_element_tag": "input",
+                     "element_id": 281,
+                     "child_array": "",
+                     "parent_id": 89,
+                     "attributes": [
+                        {
+                           "emr_application_id": 281,
+                           "element_id": "F-281",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-control"
+                        },
+                        {
+                           "emr_application_id": 281,
+                           "element_id": "F-281",
+                           "attribute_desc": "name",
+                           "attribute_value": "S-89"
+                        },
+                        {
+                           "emr_application_id": 281,
+                           "element_id": "F-281",
+                           "attribute_desc": "id",
+                           "attribute_value": "If YES, Explain:"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-281"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "div",
+                     "element_id": 90,
+                     "child_array": "120,1210,1211",
+                     "parent_id": 135,
+                     "attributes": [
+                        {
+                           "emr_application_id": 90,
+                           "element_id": "S-90",
+                           "attribute_desc": "className",
+                           "attribute_value": "row mt-4 container"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-90"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "label",
+                     "element_id": 120,
+                     "child_array": "",
+                     "parent_id": 90,
+                     "attributes": [
+                        {
+                           "emr_application_id": 120,
+                           "element_id": "F-120",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        },
+                        {
+                           "emr_application_id": 120,
+                           "element_id": "F-120",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-90"
+                        },
+                        {
+                           "emr_application_id": 120,
+                           "element_id": "F-120",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Have you been provided with a copy of the VIS & provided with\r\ntime to ask questions?"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-120"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 121,
+                     "body_element_tag": "div",
+                     "element_id": 1210,
+                     "child_array": "24138,25139",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-1 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "24,25"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-121"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 24,
+                     "body_element_tag": "input",
+                     "element_id": 24138,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-121",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-16"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-121"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 25,
+                     "body_element_tag": "label",
+                     "element_id": 25139,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-121",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Yes"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-121"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 121,
+                     "body_element_tag": "div",
+                     "element_id": 1211,
+                     "child_array": "24140,25141",
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check mt-4 form-check-inline col-1 text-start"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E161",
+                           "attribute_desc": "child_array",
+                           "attribute_value": "24,25"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-121"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 24,
+                     "body_element_tag": "input",
+                     "element_id": 24140,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-121",
+                           "attribute_desc": "id",
+                           "attribute_value": "LOV-17"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-input"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "E119",
+                           "attribute_desc": "type",
+                           "attribute_value": "radio"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-121"
+                  },
+                  {
+                     "emr_application_body_id": null,
+                     "fk_emr_application_id": null,
+                     "body_order": 25,
+                     "body_element_tag": "label",
+                     "element_id": 25141,
+                     "child_array": null,
+                     "parent_id": null,
+                     "attributes": [
+                        {
+                           "emr_application_id": 25,
+                           "element_id": "F-121",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "No"
+                        },
+                        {
+                           "emr_application_id": null,
+                           "element_id": "A17",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-121"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 2,
+                     "body_element_tag": "lov",
+                     "element_id": 121,
+                     "child_array": "",
+                     "parent_id": 90,
+                     "attributes": [
+                        {
+                           "emr_application_id": 121,
+                           "element_id": "F-121",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-control col-4"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-121"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "div",
+                     "element_id": 93,
+                     "child_array": "126,127,128,129",
+                     "parent_id": 135,
+                     "attributes": [
+                        {
+                           "emr_application_id": 93,
+                           "element_id": "S-93",
+                           "attribute_desc": "className",
+                           "attribute_value": "row mt-4"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-93"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "label",
+                     "element_id": 126,
+                     "child_array": "",
+                     "parent_id": 93,
+                     "attributes": [
+                        {
+                           "emr_application_id": 126,
+                           "element_id": "F-126",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        },
+                        {
+                           "emr_application_id": 126,
+                           "element_id": "F-126",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-93"
+                        },
+                        {
+                           "emr_application_id": 126,
+                           "element_id": "F-126",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Patient Signature"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-126"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 2,
+                     "body_element_tag": "signature",
+                     "element_id": 127,
+                     "child_array": "",
+                     "parent_id": 93,
+                     "attributes": [
+                        {
+                           "emr_application_id": 127,
+                           "element_id": "F-127",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-control col-4"
+                        },
+                        {
+                           "emr_application_id": 127,
+                           "element_id": "F-127",
+                           "attribute_desc": "id",
+                           "attribute_value": "Patient Signature"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 19,
+                           "fk_emr_appl_body_section_id": 19,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-127"
+                        }
+                     ],
+                     "field_id": "F-127"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 3,
+                     "body_element_tag": "label",
+                     "element_id": 128,
+                     "child_array": "",
+                     "parent_id": 93,
+                     "attributes": [
+                        {
+                           "emr_application_id": 128,
+                           "element_id": "F-128",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-check-label"
+                        },
+                        {
+                           "emr_application_id": 128,
+                           "element_id": "F-128",
+                           "attribute_desc": "for",
+                           "attribute_value": "S-93"
+                        },
+                        {
+                           "emr_application_id": 128,
+                           "element_id": "F-128",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Date:"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "F-128"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 4,
+                     "body_element_tag": "input",
+                     "element_id": 129,
+                     "child_array": "",
+                     "parent_id": 93,
+                     "attributes": [
+                        {
+                           "emr_application_id": 129,
+                           "element_id": "F-129",
+                           "attribute_desc": "type",
+                           "attribute_value": "date"
+                        },
+                        {
+                           "emr_application_id": 129,
+                           "element_id": "F-129",
+                           "attribute_desc": "className",
+                           "attribute_value": "form-control col-4"
+                        },
+                        {
+                           "emr_application_id": 129,
+                           "element_id": "F-129",
+                           "attribute_desc": "name",
+                           "attribute_value": "S-93"
+                        },
+                        {
+                           "emr_application_id": 129,
+                           "element_id": "F-129",
+                           "attribute_desc": "id",
+                           "attribute_value": "Date:"
+                        }
+                     ],
+                     "field_validation": [
+                        {
+                           "emr_appl_body_section_val_id": 21,
+                           "fk_emr_appl_body_section_id": 21,
+                           "emr_form_validation_key": "V6",
+                           "emr_form_validation_value": "",
+                           "field_desc": "required",
+                           "element_id": "F-129"
+                        },
+                        {
+                           "emr_appl_body_section_val_id": 7,
+                           "fk_emr_appl_body_section_id": 7,
+                           "emr_form_validation_key": "V2",
+                           "emr_form_validation_value": "today:7",
+                           "field_desc": "minvalue",
+                           "element_id": "F-129"
+                        },
+                        {
+                           "emr_appl_body_section_val_id": 8,
+                           "fk_emr_appl_body_section_id": 8,
+                           "emr_form_validation_key": "V3",
+                           "emr_form_validation_value": "today:4",
+                           "field_desc": "maxvalue",
+                           "element_id": "F-129"
+                        }
+                     ],
+                     "field_id": "F-129"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "button",
+                     "element_id": 191,
+                     "child_array": "",
+                     "parent_id": 190,
+                     "attributes": [
+                        {
+                           "emr_application_id": 191,
+                           "element_id": "S-191",
+                           "attribute_desc": "onclick",
+                           "attribute_value": "alert('Hello world!')"
+                        },
+                        {
+                           "emr_application_id": 191,
+                           "element_id": "S-191",
+                           "attribute_desc": "type",
+                           "attribute_value": "submit"
+                        },
+                        {
+                           "emr_application_id": 191,
+                           "element_id": "S-191",
+                           "attribute_desc": "submit_url",
+                           "attribute_value": ""
+                        },
+                        {
+                           "emr_application_id": 191,
+                           "element_id": "S-191",
+                           "attribute_desc": "className",
+                           "attribute_value": "btn btn-primary btn-sm"
+                        },
+                        {
+                           "emr_application_id": 191,
+                           "element_id": "S-191",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "Save Button"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-191"
+                  },
+                  {
+                     "emr_application_body_id": 28,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "div",
+                     "element_id": 190,
+                     "child_array": "191",
+                     "parent_id": 135,
+                     "attributes": [
+                        {
+                           "emr_application_id": 190,
+                           "element_id": "S-190",
+                           "attribute_desc": "className",
+                           "attribute_value": "col-auto"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-190"
+                  }
+               ]
+            },
+            {
+               "emr_application_body_id": "B-29",
+               "fk_emr_application_id": 25,
+               "order_id": 3,
+               "fk_emr_form_element_tag_id": null,
+               "element_tag": "footer",
+               "sections": [
+                  {
+                     "emr_application_body_id": 29,
+                     "fk_emr_application_id": 25,
+                     "body_order": 0,
+                     "body_element_tag": "div",
+                     "element_id": 0,
+                     "child_array": "206",
+                     "parent_id": 0,
+                     "attributes": [],
+                     "field_validation": [],
+                     "field_id": ""
+                  },
+                  {
+                     "emr_application_body_id": 29,
+                     "fk_emr_application_id": 25,
+                     "body_order": 1,
+                     "body_element_tag": "footer",
+                     "element_id": 206,
+                     "child_array": "207,208,209",
+                     "parent_id": 0,
+                     "attributes": [
+                        {
+                           "emr_application_id": 206,
+                           "element_id": "S-206",
+                           "attribute_desc": "className",
+                           "attribute_value": "blockquote-footer container"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-206"
+                  },
+                  {
+                     "emr_application_body_id": 29,
+                     "fk_emr_application_id": 25,
+                     "body_order": 2,
+                     "body_element_tag": "hr",
+                     "element_id": 207,
+                     "child_array": "",
+                     "parent_id": 206,
+                     "attributes": [],
+                     "field_validation": [],
+                     "field_id": "S-207"
+                  },
+                  {
+                     "emr_application_body_id": 29,
+                     "fk_emr_application_id": 25,
+                     "body_order": 3,
+                     "body_element_tag": "p",
+                     "element_id": 208,
+                     "child_array": "",
+                     "parent_id": 206,
+                     "attributes": [
+                        {
+                           "emr_application_id": 208,
+                           "element_id": "S-208",
+                           "attribute_desc": "className",
+                           "attribute_value": "mb-1"
+                        },
+                        {
+                           "emr_application_id": 208,
+                           "element_id": "S-208",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "&copy; 2023 Fire Department, City of New York"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-208"
+                  },
+                  {
+                     "emr_application_body_id": 29,
+                     "fk_emr_application_id": 25,
+                     "body_order": 4,
+                     "body_element_tag": "p",
+                     "element_id": 209,
+                     "child_array": "",
+                     "parent_id": 206,
+                     "attributes": [
+                        {
+                           "emr_application_id": 209,
+                           "element_id": "S-209",
+                           "attribute_desc": "innerText",
+                           "attribute_value": "07-13-2023"
+                        }
+                     ],
+                     "field_validation": [],
+                     "field_id": "S-209"
+                  }
+               ]
+            }
+         ],
+         "emr_application_id": 25,
+         "unit": "BHS",
+         "application_description": "BIOPOD Influenza Vaccination"
+      }
+   ]
+}

@@ -1,0 +1,42 @@
+/* app/edit-create/components/PagePreview.module.css */
+.previewContainer {
+  flex-grow: 1;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-left: 1px solid #eee;
+  border-right: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+}
+
+.previewContainer h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 1.5rem;
+}
+
+.previewContent {
+  flex-grow: 1;
+  padding: 15px;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: auto; 
+  position: relative; 
+}
+
+/* Basic styling for elements within the preview */
+.previewContent h1 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.previewContent p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+

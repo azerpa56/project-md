@@ -1,0 +1,123 @@
+/* app/register/register.module.css */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 60px); /* Adjust for header/footer if needed */
+    padding: 2rem;
+    background-color: white;
+  }
+  
+  .title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 1.5rem;
+  }
+  
+  .form {
+    background-color: #f7f7f7;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+  }
+  
+  .formGroup {
+    margin-bottom: 1.5rem;
+  }
+  
+  .label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #555;
+    font-weight: bold;
+  }
+  
+  .input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+  }
+  
+  .button {
+    background-color: #28a745; /* Use the green from the CTA */
+    color: white;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+  }
+  
+  .button:hover {
+    background-color: #1e7e34;
+  }
+  
+  .error {
+    color: #dc3545;
+    margin-top: 1rem;
+  }
+  
+  .footer {
+    margin-top: 2rem;
+    color: #777;
+    text-align: center;
+  }
+  
+  .link {
+    color: #007bff;
+    text-decoration: underline;
+  }
+  
+  .link:hover {
+    color: #0056b3;
+  }
+
+/* Styles for medium screens (e.g., tablets) */
+@media screen and (max-width: 768px) {
+    .container {
+        width: 60vw;
+        /* Make the container wider on smaller screens */
+        padding: 20px;
+    }
+
+    .button {
+        width: 70%;
+    }
+
+    .title {
+        font-size: 2rem;
+        margin-bottom: 25px;
+    }
+}
+
+/* Styles for small screens (e.g., mobile phones) */
+@media screen and (max-width: 480px) {
+    .container {
+        width: 90vw;
+        /* Make the container take up most of the screen on mobile */
+        padding: 25px;
+    }
+
+    .button {
+        width: 100%;
+        /* Make the button full width on mobile */
+    }
+
+    .title {
+        font-size: 1.75rem;
+        margin-bottom: 20px;
+    }
+
+    .formGroup {
+        margin-bottom: 20px;
+        /* Increase spacing on smaller screens */
+    }
+}

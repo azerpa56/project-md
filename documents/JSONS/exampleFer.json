@@ -1,0 +1,305 @@
+{
+    "app_status": true,
+    "app_title": "taquito",
+    "app_domain": "taquito.com",
+    "customer_name": "ALEJANDRO",
+    "sections": [
+        {
+            "element_id": 1,
+            "attributes": [
+                {
+                    "attributeId": 86,
+                    "attributeName": "class",
+                    "attributeValue": "1.0"
+                }
+            ],
+            "element_children": [
+                {
+                    "element_id": 2,
+                    "attributes": [
+                        {
+                            "attributeId": 87,
+                            "attributeName": "class",
+                            "attributeValue": "2.0"
+                        },
+                        {
+                            "attributeId": 88,
+                            "attributeName": "style",
+                            "attributeValue": "width: 40vh;float: left; background-color: green;height: 100%; padding: 1.5em;"
+                        }
+                    ],
+                    "element_children": [
+                        {
+                            "element_id": 4,
+                            "attributes": [
+                                {
+                                    "attributeId": 90,
+                                    "attributeName": "style",
+                                    "attributeValue": "margin: 1.5em;"
+                                }
+                            ],
+                            "element_children": [
+                                {
+                                    "element_id": 7,
+                                    "attributes": [
+                                        {
+                                            "attributeId": 93,
+                                            "attributeName": "innerText",
+                                            "attributeValue": "home"
+                                        }
+                                    ],
+                                    "element_children": [],
+                                    "element_name": "button"
+                                }
+                            ],
+                            "element_name": "section"
+                        },
+                        {
+                            "element_id": 5,
+                            "attributes": [
+                                {
+                                    "attributeId": 91,
+                                    "attributeName": "style",
+                                    "attributeValue": "margin: 1.5em;"
+                                }
+                            ],
+                            "element_children": [
+                                {
+                                    "element_id": 8,
+                                    "attributes": [
+                                        {
+                                            "attributeId": 94,
+                                            "attributeName": "innerText",
+                                            "attributeValue": "about us"
+                                        }
+                                    ],
+                                    "element_children": [],
+                                    "element_name": "button"
+                                }
+                            ],
+                            "element_name": "section"
+                        },
+                        {
+                            "element_id": 6,
+                            "attributes": [
+                                {
+                                    "attributeId": 92,
+                                    "attributeName": "style",
+                                    "attributeValue": "margin: 1.5em;"
+                                }
+                            ],
+                            "element_children": [
+                                {
+                                    "element_id": 9,
+                                    "attributes": [
+                                        {
+                                            "attributeId": 95,
+                                            "attributeName": "innerText",
+                                            "attributeValue": "contact us"
+                                        }
+                                    ],
+                                    "element_children": [],
+                                    "element_name": "button"
+                                }
+                            ],
+                            "element_name": "section"
+                        }
+                    ],
+                    "element_name": "div"
+                },
+                {
+                    "element_id": 3,
+                    "attributes": [
+                        {
+                            "attributeId": 89,
+                            "attributeName": "class",
+                            "attributeValue": "2.0"
+                        }
+                    ],
+                    "element_children": [
+                        {
+                            "element_id": 10,
+                            "attributes": [],
+                            "element_children": [
+                                {
+                                    "element_id": 11,
+                                    "attributes": [
+                                        {
+                                            "attributeId": 74,
+                                            "attributeName": "innerText",
+                                            "attributeValue": "Tittle"
+                                        }
+                                    ],
+                                    "element_children": [],
+                                    "element_name": "h1"
+                                }
+                            ],
+                            "element_name": "section"
+                        },
+                        {
+                            "element_id": 12,
+                            "attributes": [],
+                            "element_children": [
+                                {
+                                    "element_id": 13,
+                                    "attributes": [],
+                                    "element_children": [
+                                        {
+                                            "element_id": 14,
+                                            "attributes": [
+                                                {
+                                                    "attributeId": 77,
+                                                    "attributeName": "style",
+                                                    "attributeValue": "float: left; margin: 3em;"
+                                                }
+                                            ],
+                                            "element_children": [
+                                                {
+                                                    "element_id": 17,
+                                                    "attributes": [
+                                                        {
+                                                            "attributeId": 80,
+                                                            "attributeName": "src",
+                                                            "attributeValue": "https://assets.elgourmet.com/wp-content/uploads/2023/10/EMPANADAS-1-1024x683.jpg.webp"
+                                                        },
+                                                        {
+                                                            "attributeId": 81,
+                                                            "attributeName": "width",
+                                                            "attributeValue": "200"
+                                                        }
+                                                    ],
+                                                    "element_children": [],
+                                                    "element_name": "img"
+                                                }
+                                            ],
+                                            "element_name": "div"
+                                        },
+                                        {
+                                            "element_id": 15,
+                                            "attributes": [
+                                                {
+                                                    "attributeId": 78,
+                                                    "attributeName": "style",
+                                                    "attributeValue": "float: left; margin: 3em;"
+                                                }
+                                            ],
+                                            "element_children": [
+                                                {
+                                                    "element_id": 18,
+                                                    "attributes": [
+                                                        {
+                                                            "attributeId": 83,
+                                                            "attributeName": "width",
+                                                            "attributeValue": "200"
+                                                        },
+                                                        {
+                                                            "attributeId": 82,
+                                                            "attributeName": "src",
+                                                            "attributeValue": "https://assets.elgourmet.com/wp-content/uploads/2023/10/EMPANADAS-1-1024x683.jpg.webp"
+                                                        }
+                                                    ],
+                                                    "element_children": [],
+                                                    "element_name": "img"
+                                                }
+                                            ],
+                                            "element_name": "div"
+                                        },
+                                        {
+                                            "element_id": 16,
+                                            "attributes": [
+                                                {
+                                                    "attributeId": 79,
+                                                    "attributeName": "style",
+                                                    "attributeValue": "float: left; margin: 3em;"
+                                                }
+                                            ],
+                                            "element_children": [
+                                                {
+                                                    "element_id": 19,
+                                                    "attributes": [
+                                                        {
+                                                            "attributeId": 84,
+                                                            "attributeName": "src",
+                                                            "attributeValue": "https://assets.elgourmet.com/wp-content/uploads/2023/10/EMPANADAS-1-1024x683.jpg.webp"
+                                                        },
+                                                        {
+                                                            "attributeId": 85,
+                                                            "attributeName": "width",
+                                                            "attributeValue": "200"
+                                                        }
+                                                    ],
+                                                    "element_children": [],
+                                                    "element_name": "img"
+                                                }
+                                            ],
+                                            "element_name": "div"
+                                        }
+                                    ],
+                                    "element_name": "div"
+                                }
+                            ],
+                            "element_name": "section"
+                        },
+                        {
+                            "element_id": 20,
+                            "attributes": [],
+                            "element_children": [
+                                {
+                                    "element_id": 21,
+                                    "attributes": [
+                                        {
+                                            "attributeId": 96,
+                                            "attributeName": "innerText",
+                                            "attributeValue": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis quisquam quidem corporis molestias neque cupiditate deserunt, suscipit at consequuntur sequi quas qui minus veniam eum, soluta sint velit atque vitae."
+                                        }
+                                    ],
+                                    "element_children": [],
+                                    "element_name": "p"
+                                },
+                                {
+                                    "element_id": 22,
+                                    "attributes": [
+                                        {
+                                            "attributeId": 73,
+                                            "attributeName": "innerText",
+                                            "attributeValue": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis quisquam quidem corporis molestias neque cupiditate deserunt, suscipit at consequuntur sequi quas qui minus veniam eum, soluta sint velit atque vitae."
+                                        }
+                                    ],
+                                    "element_children": [],
+                                    "element_name": "p"
+                                },
+                                {
+                                    "element_id": 23,
+                                    "attributes": [
+                                        {
+                                            "attributeId": 75,
+                                            "attributeName": "innerText",
+                                            "attributeValue": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis quisquam quidem corporis molestias neque cupiditate deserunt, suscipit at consequuntur sequi quas qui minus veniam eum, soluta sint velit atque vitae."
+                                        }
+                                    ],
+                                    "element_children": [],
+                                    "element_name": "p"
+                                },
+                                {
+                                    "element_id": 24,
+                                    "attributes": [
+                                        {
+                                            "attributeId": 76,
+                                            "attributeName": "innerText",
+                                            "attributeValue": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis quisquam quidem corporis molestias neque cupiditate deserunt, suscipit at consequuntur sequi quas qui minus veniam eum, soluta sint velit atque vitae."
+                                        }
+                                    ],
+                                    "element_children": [],
+                                    "element_name": "p"
+                                }
+                            ],
+                            "element_name": "section"
+                        }
+                    ],
+                    "element_name": "div"
+                }
+            ],
+            "element_name": "div"
+        }
+    ]
+}

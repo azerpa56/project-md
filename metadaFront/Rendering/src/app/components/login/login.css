@@ -1,0 +1,315 @@
+#mainLogin{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    background-color: #f5f5f5;
+}
+
+#mainLogin .card .front #form-login h2{
+    width: 80%;
+    font-size: 30px;
+    text-align: center;
+}
+
+#mainLogin .card .front #form-login h2{
+    width: 80%;
+    font-size: 30px;
+    text-align: center;
+}
+
+/* Effect Card */
+.card {
+    perspective: 1000px;
+    width: 40%;
+    height: 70%;
+    position: relative;
+  }
+  
+  .front, .back {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    backface-visibility: hidden;
+    transition: transform 0.6s;
+  }
+  
+.front {
+    transform: rotateY(0deg);
+}
+  
+.back {
+    transform: rotateY(180deg);
+}
+  
+.card.login .front {
+    transform: rotateY(0deg);
+}
+  
+.card.login .back {
+    transform: rotateY(180deg);
+}
+  
+.card.register .front {
+    transform: rotateY(-180deg);
+}
+  
+.card.register .back {
+    transform: rotateY(0deg);
+}
+
+/* Form Login */
+#form-login{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+
+    width: 100%;
+    height: 100%;
+
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+}
+
+#form-login .form-group{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    width: 80%;
+    height: 10%;
+}
+
+#form-login .form-group label{
+  margin: 0;
+  padding: 0;
+}
+
+#form-login .form-group label svg{
+    width: 40px;
+    height: auto;
+    text-align: center;
+}
+
+#form-login .form-group input{
+    width: 50%;
+    height: 80%;
+    border: none;
+    border-bottom: 1px solid black;
+    padding: 5px;
+}
+
+#form-login .form-group input:focus{
+    outline: none;
+}
+
+#form-login button{
+    width: 30%;
+    height: 10%;
+
+    border-radius: 5px;
+    padding: 5px;
+
+    font-size: 20px;
+
+    border: 1px solid rgb(0, 0, 0);
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+
+    transition: all 1s ease;
+}
+
+#form-login button:hover{
+  cursor: pointer;
+  background-color: #f5f5f5;
+  color: black;
+}
+
+#form-login #buttonChangeCard{
+    width: 100%;
+    height: 10%;
+
+    text-align: center;
+
+    border-radius: 5px;
+    padding: 5px;
+
+    text-decoration: underline;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    transition: all 1s ease;
+}
+
+#form-login #buttonChangeCard:hover{
+  cursor: pointer;
+  color: saddlebrown;
+}
+
+/* See Password Effect */
+
+.activeSee{
+  display: block;
+  transition: all 0.7s ease-in-out;
+  cursor: pointer;
+}
+
+.desactiveSee{
+  display: none;
+  transition: all 0.7s ease-in-out;
+  cursor: pointer;
+}
+
+
+/* Form Register */
+#form-register{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+
+    width: 100%;
+    height: 100%;
+
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+}
+
+#form-register #group-register{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+
+  width: 100%;
+  height: 50%;
+}
+
+#form-register #group-register .form-group{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+
+  width: 50%;
+  height: 10%;
+}
+
+#form-register #group-register .form-group label{
+  margin: 0;
+  padding: 0;
+
+  width: 30%;
+}
+
+/* #form-register #group-register label svg{
+    width: 40px;
+    height: auto;
+    text-align: center;
+} */
+
+#form-register #group-register .form-group .password{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  margin: 0;
+  padding: 0;
+
+  width: 70%;
+  height: 100%;
+}
+
+#form-register #group-register .form-group .password input{
+  width: 90%;
+}
+
+#form-register #group-register .form-group .password progress{
+  width: 90%;
+  height: 50%;
+}
+
+#form-register #group-register .form-group input[type="text"], input[type="password"]{
+    width: 60%;
+    height: 80%;
+    border: none;
+    border-bottom: 1px solid black;
+    padding: 5px;
+}
+
+#form-register #group-register .form-group select{
+  text-align: center;
+    width: 60%;
+    height: 100%;
+    border: none;
+    border-bottom: 1px solid black;
+    padding: 5px;
+}
+
+#form-register #group-register .form-group input[type="date"]{
+  text-align: center;
+    width: 60%;
+    height: 100%;
+    border: none;
+    border-bottom: 1px solid black;
+    padding: 5px;
+}
+
+#form-register #group-register .form-group input:focus{
+    outline: none;
+}
+
+
+#form-register button{
+  width: 30%;
+  height: 10%;
+
+  border-radius: 5px;
+  padding: 5px;
+
+  font-size: 20px;
+
+  border: 1px solid rgb(0, 0, 0);
+  background-color: rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
+
+  transition: all 1s ease;
+}
+
+#form-register button:hover{
+  cursor: pointer;
+  background-color: #f5f5f5;
+  color: black;
+}
+
+#form-register #buttonChangeCard{
+  width: 100%;
+  height: 10%;
+
+  text-align: center;
+
+  border-radius: 5px;
+  padding: 5px;
+
+  text-decoration: underline;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  transition: all 1s ease;
+}
+
+#form-register #buttonChangeCard:hover{
+cursor: pointer;
+color: saddlebrown;
+}
