@@ -1,0 +1,142 @@
+{
+    "app_id":"1",
+    "app_name":"Alejadro's shop",
+    "sections":[
+        {
+            "section_name":"navbar",
+            "elements":[
+                {
+                    "element_id":"1",
+                    "element_name":"button",
+                    "element_children":[],
+                    "attributes":[
+                        {
+                            "attribute_name":"innerText",
+                            "attribute_value":"Button 1"
+                        },
+                        {
+                            "attribute_name":"id",
+                            "attribute_value":"1"
+                        },
+                        {
+                            "attribute_name":"class",
+                            "attribute_value":"button"
+                        }
+                    
+                    ]
+                },
+                {
+                    "element_id":"2",
+                    "element_name":"button",
+                    "element_children":[],
+                    "attributes":[
+                        {
+                            "attribute_name":"innerText",
+                            "attribute_value":"Button 2"
+                        },
+                        {
+                            "attribute_name":"id",
+                            "attribute_value":"2"
+                        },
+                        {
+                            "attribute_name":"class",
+                            "attribute_value":"button"
+                        },
+                        {
+                            "attribute_name":"onclick",
+                            "attribute_value":"getDate"
+                        }
+                    ]
+                },
+                {
+                    "element_id":"3",
+                    "element_name":"button",
+                    "element_children":[],
+                    "attributes":[
+                        {
+                            "attribute_name":"innerText",
+                            "attribute_value":"Button 3"
+                        },
+                        {
+                            "attribute_name":"id",
+                            "attribute_value":"3"
+                        },
+                        {
+                            "attribute_name":"class",
+                            "attribute_value":"button"
+                        },
+                        {
+                            "attribute_name":"onclick",
+                            "attribute_value":"getDate"
+                        }
+                    ]
+                },
+                {
+                    "element_id":"4",
+                    "element_name":"img",
+                    "attributes":[
+                        {
+                            "attribute_name":"src",
+                            "attribute_value":"./logo.png"
+                        },
+                        {
+                            "attribute_name":"id",
+                            "attribute_value":"4"
+                        },
+                        {
+                            "attribute_name":"class",
+                            "attribute_value":"image"
+                        },
+                        {
+                            "attribute_name":"width",
+                            "attribute_value":"100px"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "section_name":"home",
+            "elements":[
+                {
+                    "element_id":"10",
+                    "element_name":"p",
+                    "element_children": [],
+                    "attributes":[
+                        {
+                            "attribute_name":"innerText",
+                            "attribute_value":"Hello Word"
+                        },
+                        {
+                          "attribute_name": "id",
+                          "attribute_value": "10"
+                        },
+                        {
+                          "attribute_name": "class",
+                          "attribute_value": "clase-parrafo"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "section_name":"footer",
+            "elements":[
+                {
+                    "element_id":"11",
+                    "element_name":"p",
+                    "attributes":[
+                        {
+                            "attribute_name":"innerText",
+                            "attribute_value":"@2024 CopyWrite SCS"
+                        },
+                        {
+                          "attribute_name": "id",
+                          "attribute_value": "11"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

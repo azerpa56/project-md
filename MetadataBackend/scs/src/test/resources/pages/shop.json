@@ -1,0 +1,144 @@
+{
+    "app_id": "1",
+    "app_name": "Shop",
+    "sections": [
+      {
+        "section_name": "header",
+        "elements": [
+          {
+            "element_id": "1",
+            "element_name": "img",
+            "element_children": [],
+            "attributes": [
+              {
+                "attribute_name":"src",
+                "attribute_value":"/logo.png"
+              },
+              {
+                  "attribute_name":"id",
+                  "attribute_value":"2"
+              },
+              {
+                  "attribute_name":"class",
+                  "attribute_value":"image"
+              },
+              {
+                  "attribute_name":"width",
+                  "attribute_value":"500px"
+              }
+            ]
+          },
+          {
+            "element_id": "2",
+            "element_name": "nav",
+            "element_children": [
+              {
+                "element_id": "3",
+                "element_name": "a",
+                "element_children": [],
+                "attributes": [
+                  {
+                    "attribute_name": "href",
+                    "attribute_value": "#home"
+                  },
+                  {
+                    "attribute_name": "innerText",
+                    "attribute_value": "Home"
+                  }
+                ]
+              },
+              {
+                "element_id": "4",
+                "element_name": "a",
+                "attributes": [
+                  {
+                    "attribute_name": "href",
+                    "attribute_value": "#gallery"
+                  },
+                  {
+                    "attribute_name": "innerText",
+                    "attribute_value": "Gallery"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_name": "home",
+        "elements": [
+          {
+            "element_id": "6",
+            "element_name": "article",
+            "element_children": [
+              {
+                "element_id": "7",
+                "element_name": "h1",
+                "attributes": [
+                  {
+                    "attribute_name": "innerText",
+                    "attribute_value": "Welcome"
+                  }
+                ]
+              },
+              {
+                "element_id": "8",
+                "element_name": "p",
+                "element_children":[
+                  {
+                    "element_id": "15",
+                    "element_name": "input",
+                    "attributes": [
+                      {
+                        "attribute_name": "type",
+                        "attribute_value": "submit"
+                      },
+                      {
+                        "attribute_name": "id",
+                        "attribute_value": "15"
+                      },
+                      {
+                        "attribute_name": "value",
+                        "attribute_value": "Submit"
+                      },
+                      {
+                        "attribute_name": "name",
+                        "attribute_value": "email"
+                      },
+                      {
+                        "attribute_name": "color",
+                        "attribute_value": "blue"
+                      }
+                    ]
+                  }
+                ],
+                "attributes": [
+                  {
+                    "attribute_name": "innerText",
+                    "attribute_value": "Nice to meet"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_name": "footer",
+        "elements": [
+          {
+            "element_id": "9",
+            "element_name": "p",
+            "attributes": [
+              {
+                "attribute_name": "innerText",
+                "attribute_value": "© 2023 SCS"
+              }
+            ],
+            "element_children": []
+          }
+        ]
+      }
+    ]
+  }

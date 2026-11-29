@@ -1,0 +1,42 @@
+/* Screens of the app flow (enter domain, create app, blank template) */
+.flow {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #f4f5f7;
+}
+.flow-card {
+  width: min(480px, 100%);
+  background: #fff;
+  border: 1px solid #dde0e4;
+  border-radius: 10px;
+  padding: 28px;
+  display: grid;
+  gap: 14px;
+}
+.flow-card h1 { font-size: 1.4rem; }
+.flow-form { display: grid; gap: 8px; }
+.flow-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.flow-row input { flex: 1; min-width: 0; }
+.flow input {
+  padding: 9px 11px;
+  border: 1px solid #c4c8ce;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+.flow button {
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 6px;
+  background: #1f6feb;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.flow button, .flow button * { color: #fff; }
+.flow button.secondary { background: #e6e8eb; }
+.flow button.secondary, .flow button.secondary * { color: #1d2125; }
+.flow button:disabled { opacity: 0.6; cursor: default; }
+.flow-error { color: #b42318; }
+.flow-hint { font-size: 0.9rem; color: #555; }
+.flow code { font-family: monospace; background: #f0f1f3; padding: 1px 4px; border-radius: 4px; }
